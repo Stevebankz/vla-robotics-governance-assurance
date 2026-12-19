@@ -1,0 +1,193 @@
+scenario,dimension,threshold,omitted_stack,contrast_lower,contrast_upper
+verified_unconditional,D3,1,none,-1.0,1.0
+verified_unconditional,D3,1,China,-1.0,1.0
+verified_unconditional,D3,1,EU,-1.0,1.0
+verified_unconditional,D3,1,Frontier labs,-1.0,1.0
+verified_unconditional,D3,1,ISO/IEC,-1.0,1.0
+verified_unconditional,D3,1,US,-1.0,1.0
+verified_unconditional,D3,2,none,-1.0,1.0
+verified_unconditional,D3,2,China,-1.0,1.0
+verified_unconditional,D3,2,EU,-1.0,1.0
+verified_unconditional,D3,2,Frontier labs,-1.0,1.0
+verified_unconditional,D3,2,ISO/IEC,-1.0,1.0
+verified_unconditional,D3,2,US,-1.0,1.0
+verified_unconditional,D3,3,none,-1.0,1.0
+verified_unconditional,D3,3,China,-1.0,1.0
+verified_unconditional,D3,3,EU,-1.0,1.0
+verified_unconditional,D3,3,Frontier labs,-1.0,1.0
+verified_unconditional,D3,3,ISO/IEC,-1.0,1.0
+verified_unconditional,D3,3,US,-1.0,1.0
+verified_unconditional,D3,ordinal,none,-3.0,3.0
+verified_unconditional,D3,ordinal,China,-3.0,3.0
+verified_unconditional,D3,ordinal,EU,-3.0,3.0
+verified_unconditional,D3,ordinal,Frontier labs,-3.0,3.0
+verified_unconditional,D3,ordinal,ISO/IEC,-3.0,3.0
+verified_unconditional,D3,ordinal,US,-3.0,3.0
+verified_unconditional,D4,1,none,-1.0,1.0
+verified_unconditional,D4,1,China,-1.0,1.0
+verified_unconditional,D4,1,EU,-1.0,1.0
+verified_unconditional,D4,1,Frontier labs,-1.0,1.0
+verified_unconditional,D4,1,ISO/IEC,-1.0,1.0
+verified_unconditional,D4,1,US,-1.0,1.0
+verified_unconditional,D4,2,none,-1.0,1.0
+verified_unconditional,D4,2,China,-1.0,1.0
+verified_unconditional,D4,2,EU,-1.0,1.0
+verified_unconditional,D4,2,Frontier labs,-1.0,1.0
+verified_unconditional,D4,2,ISO/IEC,-1.0,1.0
+verified_unconditional,D4,2,US,-1.0,1.0
+verified_unconditional,D4,3,none,-1.0,1.0
+verified_unconditional,D4,3,China,-1.0,1.0
+verified_unconditional,D4,3,EU,-1.0,1.0
+verified_unconditional,D4,3,Frontier labs,-1.0,1.0
+verified_unconditional,D4,3,ISO/IEC,-1.0,1.0
+verified_unconditional,D4,3,US,-1.0,1.0
+verified_unconditional,D4,ordinal,none,-3.0,3.0
+verified_unconditional,D4,ordinal,China,-3.0,3.0
+verified_unconditional,D4,ordinal,EU,-3.0,3.0
+verified_unconditional,D4,ordinal,Frontier labs,-3.0,3.0
+verified_unconditional,D4,ordinal,ISO/IEC,-3.0,3.0
+verified_unconditional,D4,ordinal,US,-3.0,3.0
+human_conditional,D3,1,none,-0.8999999999999999,1.0
+human_conditional,D3,1,China,-0.8958333333333333,1.0
+human_conditional,D3,1,EU,-0.9166666666666666,1.0
+human_conditional,D3,1,Frontier labs,-0.8749999999999999,1.0
+human_conditional,D3,1,ISO/IEC,-0.8749999999999999,1.0
+human_conditional,D3,1,US,-0.9375,1.0
+human_conditional,D3,2,none,-0.9166666666666666,1.0
+human_conditional,D3,2,China,-0.8958333333333333,1.0
+human_conditional,D3,2,EU,-0.9375,1.0
+human_conditional,D3,2,Frontier labs,-0.8958333333333333,1.0
+human_conditional,D3,2,ISO/IEC,-0.8958333333333333,1.0
+human_conditional,D3,2,US,-0.9583333333333333,1.0
+human_conditional,D3,3,none,-1.0,1.0
+human_conditional,D3,3,China,-1.0,1.0
+human_conditional,D3,3,EU,-1.0,1.0
+human_conditional,D3,3,Frontier labs,-1.0,1.0
+human_conditional,D3,3,ISO/IEC,-1.0,1.0
+human_conditional,D3,3,US,-1.0,1.0
+human_conditional,D3,ordinal,none,-2.8166666666666664,3.0
+human_conditional,D3,ordinal,China,-2.7916666666666665,3.0
+human_conditional,D3,ordinal,EU,-2.8541666666666665,3.0
+human_conditional,D3,ordinal,Frontier labs,-2.770833333333333,3.0
+human_conditional,D3,ordinal,ISO/IEC,-2.770833333333333,3.0
+human_conditional,D3,ordinal,US,-2.895833333333333,3.0
+human_conditional,D4,1,none,-0.95,1.0
+human_conditional,D4,1,China,-0.9375,1.0
+human_conditional,D4,1,EU,-0.9375,1.0
+human_conditional,D4,1,Frontier labs,-1.0,1.0
+human_conditional,D4,1,ISO/IEC,-0.9375,1.0
+human_conditional,D4,1,US,-0.9375,1.0
+human_conditional,D4,2,none,-0.9833333333333334,1.0
+human_conditional,D4,2,China,-0.9791666666666667,1.0
+human_conditional,D4,2,EU,-0.9791666666666667,1.0
+human_conditional,D4,2,Frontier labs,-1.0,1.0
+human_conditional,D4,2,ISO/IEC,-0.9791666666666667,1.0
+human_conditional,D4,2,US,-0.9791666666666667,1.0
+human_conditional,D4,3,none,-1.0,1.0
+human_conditional,D4,3,China,-1.0,1.0
+human_conditional,D4,3,EU,-1.0,1.0
+human_conditional,D4,3,Frontier labs,-1.0,1.0
+human_conditional,D4,3,ISO/IEC,-1.0,1.0
+human_conditional,D4,3,US,-1.0,1.0
+human_conditional,D4,ordinal,none,-2.933333333333333,3.0
+human_conditional,D4,ordinal,China,-2.9166666666666665,3.0
+human_conditional,D4,ordinal,EU,-2.9166666666666665,3.0
+human_conditional,D4,ordinal,Frontier labs,-3.0,3.0
+human_conditional,D4,ordinal,ISO/IEC,-2.9166666666666665,3.0
+human_conditional,D4,ordinal,US,-2.9166666666666665,3.0
+combined_conditional,D3,1,none,-0.811111111111111,0.9666666666666667
+combined_conditional,D3,1,China,-0.8333333333333331,1.0
+combined_conditional,D3,1,EU,-0.8055555555555555,0.9583333333333333
+combined_conditional,D3,1,Frontier labs,-0.8263888888888888,0.9583333333333333
+combined_conditional,D3,1,ISO/IEC,-0.7638888888888888,0.9583333333333333
+combined_conditional,D3,1,US,-0.8263888888888888,0.9583333333333333
+combined_conditional,D3,2,none,-0.8555555555555554,1.0
+combined_conditional,D3,2,China,-0.8333333333333331,1.0
+combined_conditional,D3,2,EU,-0.8611111111111109,1.0
+combined_conditional,D3,2,Frontier labs,-0.8819444444444443,1.0
+combined_conditional,D3,2,ISO/IEC,-0.8194444444444443,1.0
+combined_conditional,D3,2,US,-0.8819444444444443,1.0
+combined_conditional,D3,3,none,-1.0,1.0
+combined_conditional,D3,3,China,-1.0,1.0
+combined_conditional,D3,3,EU,-1.0,1.0
+combined_conditional,D3,3,Frontier labs,-1.0,1.0
+combined_conditional,D3,3,ISO/IEC,-1.0,1.0
+combined_conditional,D3,3,US,-1.0,1.0
+combined_conditional,D3,ordinal,none,-2.6666666666666665,2.966666666666667
+combined_conditional,D3,ordinal,China,-2.6666666666666665,3.0
+combined_conditional,D3,ordinal,EU,-2.6666666666666665,2.9583333333333335
+combined_conditional,D3,ordinal,Frontier labs,-2.708333333333333,2.9583333333333335
+combined_conditional,D3,ordinal,ISO/IEC,-2.583333333333333,2.9583333333333335
+combined_conditional,D3,ordinal,US,-2.708333333333333,2.9583333333333335
+combined_conditional,D4,1,none,-0.95,1.0
+combined_conditional,D4,1,China,-0.9375,1.0
+combined_conditional,D4,1,EU,-0.9375,1.0
+combined_conditional,D4,1,Frontier labs,-1.0,1.0
+combined_conditional,D4,1,ISO/IEC,-0.9375,1.0
+combined_conditional,D4,1,US,-0.9375,1.0
+combined_conditional,D4,2,none,-0.95,1.0
+combined_conditional,D4,2,China,-0.9375,1.0
+combined_conditional,D4,2,EU,-0.9375,1.0
+combined_conditional,D4,2,Frontier labs,-1.0,1.0
+combined_conditional,D4,2,ISO/IEC,-0.9375,1.0
+combined_conditional,D4,2,US,-0.9375,1.0
+combined_conditional,D4,3,none,-1.0,1.0
+combined_conditional,D4,3,China,-1.0,1.0
+combined_conditional,D4,3,EU,-1.0,1.0
+combined_conditional,D4,3,Frontier labs,-1.0,1.0
+combined_conditional,D4,3,ISO/IEC,-1.0,1.0
+combined_conditional,D4,3,US,-1.0,1.0
+combined_conditional,D4,ordinal,none,-2.9,3.0
+combined_conditional,D4,ordinal,China,-2.875,3.0
+combined_conditional,D4,ordinal,EU,-2.875,3.0
+combined_conditional,D4,ordinal,Frontier labs,-3.0,3.0
+combined_conditional,D4,ordinal,ISO/IEC,-2.875,3.0
+combined_conditional,D4,ordinal,US,-2.875,3.0
+combined_plus_S1,D3,1,none,-0.7944444444444443,0.9666666666666667
+combined_plus_S1,D3,1,China,-0.8124999999999999,1.0
+combined_plus_S1,D3,1,EU,-0.8055555555555555,0.9583333333333333
+combined_plus_S1,D3,1,Frontier labs,-0.8055555555555555,0.9583333333333333
+combined_plus_S1,D3,1,ISO/IEC,-0.7430555555555555,0.9583333333333333
+combined_plus_S1,D3,1,US,-0.8055555555555555,0.9583333333333333
+combined_plus_S1,D3,2,none,-0.8388888888888888,1.0
+combined_plus_S1,D3,2,China,-0.8124999999999999,1.0
+combined_plus_S1,D3,2,EU,-0.8611111111111109,1.0
+combined_plus_S1,D3,2,Frontier labs,-0.8611111111111109,1.0
+combined_plus_S1,D3,2,ISO/IEC,-0.7986111111111109,1.0
+combined_plus_S1,D3,2,US,-0.861111111111111,1.0
+combined_plus_S1,D3,3,none,-1.0,1.0
+combined_plus_S1,D3,3,China,-1.0,1.0
+combined_plus_S1,D3,3,EU,-1.0,1.0
+combined_plus_S1,D3,3,Frontier labs,-1.0,1.0
+combined_plus_S1,D3,3,ISO/IEC,-1.0,1.0
+combined_plus_S1,D3,3,US,-1.0,1.0
+combined_plus_S1,D3,ordinal,none,-2.6333333333333333,2.966666666666667
+combined_plus_S1,D3,ordinal,China,-2.6249999999999996,3.0
+combined_plus_S1,D3,ordinal,EU,-2.6666666666666665,2.9583333333333335
+combined_plus_S1,D3,ordinal,Frontier labs,-2.6666666666666665,2.9583333333333335
+combined_plus_S1,D3,ordinal,ISO/IEC,-2.5416666666666665,2.9583333333333335
+combined_plus_S1,D3,ordinal,US,-2.6666666666666665,2.9583333333333335
+combined_plus_S1,D4,1,none,-0.95,1.0
+combined_plus_S1,D4,1,China,-0.9375,1.0
+combined_plus_S1,D4,1,EU,-0.9375,1.0
+combined_plus_S1,D4,1,Frontier labs,-1.0,1.0
+combined_plus_S1,D4,1,ISO/IEC,-0.9375,1.0
+combined_plus_S1,D4,1,US,-0.9375,1.0
+combined_plus_S1,D4,2,none,-0.95,1.0
+combined_plus_S1,D4,2,China,-0.9375,1.0
+combined_plus_S1,D4,2,EU,-0.9375,1.0
+combined_plus_S1,D4,2,Frontier labs,-1.0,1.0
+combined_plus_S1,D4,2,ISO/IEC,-0.9375,1.0
+combined_plus_S1,D4,2,US,-0.9375,1.0
+combined_plus_S1,D4,3,none,-1.0,1.0
+combined_plus_S1,D4,3,China,-1.0,1.0
+combined_plus_S1,D4,3,EU,-1.0,1.0
+combined_plus_S1,D4,3,Frontier labs,-1.0,1.0
+combined_plus_S1,D4,3,ISO/IEC,-1.0,1.0
+combined_plus_S1,D4,3,US,-1.0,1.0
+combined_plus_S1,D4,ordinal,none,-2.9,3.0
+combined_plus_S1,D4,ordinal,China,-2.875,3.0
+combined_plus_S1,D4,ordinal,EU,-2.875,3.0
+combined_plus_S1,D4,ordinal,Frontier labs,-3.0,3.0
+combined_plus_S1,D4,ordinal,ISO/IEC,-2.875,3.0
+combined_plus_S1,D4,ordinal,US,-2.875,3.0
