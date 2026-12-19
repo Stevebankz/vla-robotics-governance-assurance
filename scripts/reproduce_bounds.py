@@ -60,7 +60,11 @@ def main():
     assert (computed.contrast_lower <= 0).all() and (computed.contrast_upper >= 0).all()
     if args.check:
         frozen = pd.read_csv("results/identification_bounds.csv")
-        computed_check = computed.copy()\n        frozen_check = frozen.copy()\n        computed_check["threshold"] = computed_check["threshold"].astype(str)\n        frozen_check["threshold"] = frozen_check["threshold"].astype(str)\n        pd.testing.assert_frame_equal(computed_check, frozen_check, check_dtype=False, check_exact=False, atol=1e-11)
+        computed_check = computed.copy()
+        frozen_check = frozen.copy()
+        computed_check["threshold"] = computed_check["threshold"].astype(str)
+        frozen_check["threshold"] = frozen_check["threshold"].astype(str)
+        pd.testing.assert_frame_equal(computed_check, frozen_check, check_dtype=False, check_exact=False, atol=1e-11)
         print("PASS: 192 configurations match the frozen results")
     out = Path(args.output)
     out.parent.mkdir(parents=True, exist_ok=True)
