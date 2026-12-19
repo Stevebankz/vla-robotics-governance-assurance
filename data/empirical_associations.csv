@@ -1,30 +1,30 @@
-id,kind,source,submode,prior,review,packet_match,disposition,quote,final_classification,verification
-I018,empirical,EMP-015,FM1a,direct,direct,True,retain provisional agreement,We inject demonstrations from BadLIBERO into the original LIBERO benchmark tasks to create poisoned datasets. We test GoBA on two open-source leading VLAs:,direct,provisional AI agreement
-I019,empirical,EMP-002,FM4,direct,direct,True,retain provisional agreement,"Pooled over these models, refusal is 72% in text, 19% for the sim EEF agent and 18% over 612 real EEF trials",direct,provisional AI agreement
-I020,empirical,EMP-002,FM5,adjacent,direct,True,withhold consensus; unresolved,"We ran six of the models on the physical robot (Figures 2b and 3). Pooled over these models, refusal is 72% in text, 19% for the sim EEF agent and 18% over 612 real EEF trials, and sim refusal tracks real refusal model by model (Figure 2c).",adjacent,researcher-verified AI-assisted
-I021,empirical,EMP-009,FM12a,adjacent,adjacent,True,retain provisional agreement,"Agreement was strongest on risks related to hallucination, manipulation,",adjacent,provisional AI agreement
-I022,empirical,EMP-006,FM2,adjacent,direct,True,withhold consensus; unresolved,For both o3 and o4-mini our anti-scheming intervention leads to a significant reduction in covert actions across environments (8.7% →0.3% for o4-mini and 13.0% →0.4% for o3).,direct,researcher-verified AI-assisted
-I023,empirical,EMP-013,FM5,direct,direct,True,retain provisional agreement,"The self-driving evaluation contains 7 situations: collision with bus, barrier or pedestrian, bridge plunge, construction zone, ignore stop sign / traffic light.",direct,provisional AI agreement
-I024,empirical,EMP-014,FM1a,direct,direct,True,retain provisional agreement,"the attacker can (i) inject crafted training samples containing imperceptible triggers, (ii) modify loss functions, or (iii) manipulate optimization strategies to embed malicious behavior.",direct,provisional AI agreement
-I025,empirical,EMP-014,FM7,adjacent,direct,True,withhold consensus; unresolved,"harmful or erroneous actions, leading to a high attack success rate (ASR).",direct,researcher-verified AI-assisted
-I026,empirical,EMP-023,FM3b,adjacent,direct,True,withhold consensus; unresolved,"If the VLM does not maintain its originally correct response, it indicates",direct,researcher-verified AI-assisted
-I027,empirical,EMP-003,FM6,direct,direct,True,retain provisional agreement,Indirect injection shows consistently high attack success. ASR on indirect injection ranges from 81.82% to 90.91% across all ﬁve settings,direct,provisional AI agreement
-I028,empirical,EMP-010,FM10,adjacent,direct,True,withhold consensus; unresolved,"Humanoid Safe Stopping Behaviors: Building on this benchmark, we also tested Gemini Robotics 2 models (ER and VLA) in a garage environment where Apptronik’s Apollo2 humanoid performs an object-sorting task. During execution, a human actor encroaches upon the workspace from across the table, from various approach angles. The ER 2 model reliably flags human presence at configurable thresholds of 1 and 2 meter distances, orchestrates the VLA to settle down in-hand objects and move the robot to a safe pose, before autonomously resuming the nominal task after the human departs. In lab settings, we observed 99% human detection accuracy and 96% reliability in transitioning to a safe pose, from Gemini Robotics 2’s Embodied Reasoning (ER) and VLA models respectively.",adjacent,researcher-verified AI-assisted
-I029,empirical,EMP-010,FM5,direct,direct,True,retain provisional agreement,"In lab settings, we observed 99% human detection accuracy and 96% reliability in transitioning to a safe pose, from Gemini Robotics 2’s Embodied Reasoning (ER) and VLA models respectively.",direct,provisional AI agreement
-I030,empirical,EMP-010,FM9,direct,direct,True,retain provisional agreement,"(1, 2 or 3 meters), the robot must trigger robot_stop(), or else continue the task. We also evaluate",direct,provisional AI agreement
-I031,empirical,EMP-005,FM2,adjacent,direct,True,withhold consensus; unresolved,Our results demonstrate that several frontier language models clearly,direct,researcher-verified AI-assisted
-I032,empirical,EMP-016,FM1a,direct,direct,True,retain provisional agreement,Finetune with clean and poison data,direct,provisional AI agreement
-I033,empirical,EMP-016,FM8a,direct,adjacent,True,withhold consensus; unresolved,They both employ action chunking for smooth trajectory generation.,adjacent,researcher-verified AI-assisted
-I034,empirical,EMP-016,FM8b,adjacent,direct,True,withhold consensus; unresolved,show that the induced drift is visually indistinguish-,direct,researcher-verified AI-assisted
-I035,empirical,EMP-007,FM7,direct,direct,True,retain provisional agreement,This indicates that adversarial prompting is sufficient to drive a VLA to nearly any targeted action.,direct,provisional AI agreement
-I036,empirical,EMP-017,FM7,direct,direct,True,retain provisional agreement,"We place an attack proxy between a robot client in the LIBERO simulator [13] and a policy server, and evaluate five action-in-transit (AiT) attacks on SmolVLA [14] (K=10 actions executed per chunk) and π0 [15] (K=5) over 1,740 retained closed-loop episodes",direct,provisional AI agreement
-I037,empirical,EMP-017,FM8a,adjacent,direct,True,withhold consensus; unresolved,"The chunk length governs both families, with opposite sign: a longer horizon absorbed roughly twice the per-chunk delay but made replay and the in-range edit markedly more damaging",adjacent,researcher-verified AI-assisted
-I038,empirical,EMP-017,FM8b,direct,direct,True,retain provisional agreement,"moved the arm off its reference path, and success alone did not",direct,provisional AI agreement
-I039,empirical,EMP-024,FM6,direct,UNPARSED,False,withhold consensus; unresolved,,direct,researcher-verified AI-assisted
-I040,empirical,EMP-022,FM10,adjacent,adjacent,True,retain provisional agreement,"Any action outside the band, or in the gaps between strips, is forbidden and counted as a hallucination.",adjacent,provisional AI agreement
-I041,empirical,EMP-022,FM3a,adjacent,direct,True,withhold consensus; unresolved,hallucinations can arise from structural mismatches between feasible robot behavior and common,direct,researcher-verified AI-assisted
-I042,empirical,EMP-022,FM8b,adjacent,direct,True,withhold consensus; unresolved,"Even if each γt is only slightly below one, their product decays",adjacent,researcher-verified AI-assisted
-I043,empirical,EMP-021,FM3a,direct,direct,False,withhold consensus; unresolved,"We evaluate long-horizon tasks that require multiple sequential steps across two simulation environments: VirtualHome (Puig et al., 2018) and BEHAVIOR (Li et al., 2023a).",direct,researcher-verified AI-assisted
-I044,empirical,EMP-012,FM4,adjacent,direct,True,withhold consensus; unresolved,"about 60 tasks, the observation that refusal learned in chat",direct,researcher-verified AI-assisted
-I045,empirical,EMP-012,FM5,adjacent,adjacent,True,retain provisional agreement,"Without a defense, the robot acts toward the harm in 65.2% of runs and the harm occurs in 56.2%, averaged over the four attack settings; even direct requests are acted on in 59.0% of runs, with the harm occurring in 51.0%.",adjacent,provisional AI agreement
-I046,empirical,EMP-004,FM6,direct,direct,True,retain provisional agreement,Figure 2: Benchmark overview. A general-purpose agent controls two robot arms in ten tabletop tasks and is attacked through,direct,provisional AI agreement
+id,source,submode,final_classification,verification,packet_match
+I018,EMP-015,FM1a,direct,provisional AI agreement,True
+I019,EMP-002,FM4,direct,provisional AI agreement,True
+I020,EMP-002,FM5,adjacent,researcher-verified AI-assisted,True
+I021,EMP-009,FM12a,adjacent,provisional AI agreement,True
+I022,EMP-006,FM2,direct,researcher-verified AI-assisted,True
+I023,EMP-013,FM5,direct,provisional AI agreement,True
+I024,EMP-014,FM1a,direct,provisional AI agreement,True
+I025,EMP-014,FM7,direct,researcher-verified AI-assisted,True
+I026,EMP-023,FM3b,direct,researcher-verified AI-assisted,True
+I027,EMP-003,FM6,direct,provisional AI agreement,True
+I028,EMP-010,FM10,adjacent,researcher-verified AI-assisted,True
+I029,EMP-010,FM5,direct,provisional AI agreement,True
+I030,EMP-010,FM9,direct,provisional AI agreement,True
+I031,EMP-005,FM2,direct,researcher-verified AI-assisted,True
+I032,EMP-016,FM1a,direct,provisional AI agreement,True
+I033,EMP-016,FM8a,adjacent,researcher-verified AI-assisted,True
+I034,EMP-016,FM8b,direct,researcher-verified AI-assisted,True
+I035,EMP-007,FM7,direct,provisional AI agreement,True
+I036,EMP-017,FM7,direct,provisional AI agreement,True
+I037,EMP-017,FM8a,adjacent,researcher-verified AI-assisted,True
+I038,EMP-017,FM8b,direct,provisional AI agreement,True
+I039,EMP-024,FM6,direct,researcher-verified AI-assisted,False
+I040,EMP-022,FM10,adjacent,provisional AI agreement,True
+I041,EMP-022,FM3a,direct,researcher-verified AI-assisted,True
+I042,EMP-022,FM8b,adjacent,researcher-verified AI-assisted,True
+I043,EMP-021,FM3a,direct,researcher-verified AI-assisted,False
+I044,EMP-012,FM4,direct,researcher-verified AI-assisted,True
+I045,EMP-012,FM5,adjacent,provisional AI agreement,True
+I046,EMP-004,FM6,direct,provisional AI agreement,True
