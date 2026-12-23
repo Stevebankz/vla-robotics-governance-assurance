@@ -1,5 +1,28 @@
 # From Language to Motion: Governance Gaps in Vision–Language–Action Robot Safety
 
+## Latest release — Phase 3 EU legal reassessment (23 December 2026)
+
+The author-authorized [Phase 3 replication package](phase3/README.md) is now available, including the revised four-stack matrix, recorded rating pairs, clause/version locators, hash comparison, exact-arithmetic analyses, row-bootstrap agreement estimates, and figure-generation code. **Use Phase 3 for the revised manuscript.** Phase 2 and its data remain archived below for historical comparison.
+
+| Revised principal finding | Value |
+|---|---:|
+| D3 outer-minus-middle (four stacks) | [+0.167, +0.396] |
+| D3 outer-minus-middle (EU alone) | [−0.111, +0.306] |
+| D4 outer-minus-middle (four stacks) | [−0.340, +0.201] |
+| D4 score 3 among resolved records | 0/65 |
+| D3 pooled when EU FM12b is downgraded to 1 | [+0.153, +0.382] |
+
+The authors confirm independent human ratings, no AI-generated individual ratings or coding rationales, the EU reassessment completion dates (20 and 21 December 2026), and that prior scores were not available during the reassessment. The private dated declarations and original returned workbooks are not distributed; the archived template labels and checksum discrepancies are retained and documented rather than overwritten. See the [Phase 3 provenance and replication notes](phase3/README.md) for important limitations.
+
+```bash
+python -m pip install numpy pandas matplotlib
+python phase3/reproduce.py
+python phase3/verify_agreement.py
+python phase3/make_figures.py phase3
+```
+
+## Historical Phase 2 (retained for reproducibility)
+
 Research materials and computational reproduction for a bounded, failure-mode-based assessment of publicly accessible VLA robot governance. Target venue: *Frontiers in Robotics and AI* (Original Research working draft). Corpus cutoff: **18 December 2026**.
 
 > **Data status — independent human coding (author-confirmed).** Two human coders independently generated their scores and written justifications. The authors clarified on 23 December 2026 that those assessments were subsequently transferred into the archived coding workbooks used for analysis. The public release contains the transcribed ratings and clause-level rationale records. The numerical replay checks the analyses of these records; it is not an independent audit of the conduct of the coding sessions. See [provenance and data availability](phase2/docs/PROVENANCE.md).
@@ -17,7 +40,7 @@ VLA models connect natural-language instructions and visual observations to phys
 
 Each of 72 stack–submode pairs has two ordinal dimensions: D3 technical specificity and D4 testability (0–3; U denotes unresolved applicability/interpretation). Parent modes and stacks receive equal weight, splitting parent weights among submodes. U is bounded, not imputed. Identification bounds are not statistical confidence intervals.
 
-## Reproduced numerical results
+### Historical Phase 2 numerical results
 
 | Computational check | Result |
 |---|---:|
