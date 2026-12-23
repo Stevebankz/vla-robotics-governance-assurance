@@ -1,6 +1,6 @@
 # From Language to Motion: Governance Gaps in Vision–Language–Action Robot Safety
 
-## Latest release — Phase 3 EU legal reassessment (23 December 2026)
+## Latest release — Phase 3 strengthened analysis (23 December 2026)
 
 The author-authorized [Phase 3 replication package](phase3/README.md) is now available, including the revised four-stack matrix, recorded rating pairs, clause/version locators, hash comparison, exact-arithmetic analyses, row-bootstrap agreement estimates, and figure-generation code. **Use Phase 3 for the revised manuscript.** Phase 2 and its data remain archived below for historical comparison.
 
@@ -19,6 +19,15 @@ python -m pip install numpy pandas matplotlib
 python phase3/reproduce.py
 python phase3/verify_agreement.py
 python phase3/make_figures.py phase3
+```
+
+### Additional robustness checks (no new coding)
+
+The unchanged Phase 3 matrix is also assessed using parent-mode exclusions, hypothetical one-category adverse score changes, ordinal-scale mappings, joint D3/D4 threshold coverage, and an unrestricted upward-only China omission scenario. All are post hoc; they do not change the recorded ratings. D3 survives every single parent-mode removal but the lower bound reaches zero when FM1, FM2 and FM12 are omitted jointly. Only 8–14 of 72 pairs can meet both score-2 thresholds. See the [additional results and limitations](phase3/README.md#final-analytical-strengthening-same-phase-3-matrix-23-december-2026).
+
+```bash
+python phase3/strengthen_analysis.py
+python phase3/make_strengthened_figure.py phase3
 ```
 
 ## Historical Phase 2 (retained for reproducibility)
