@@ -1,0 +1,5 @@
+row_id,dimension,recorded_score,hypothetical_score,lower_bound_reduction
+R66,D3,0,1,0.041666666666666664
+R63,D3,1,2,0.041666666666666664
+R62,D3,1,2,0.041666666666666664
+R61,D3,0,1,0.041666666666666664
