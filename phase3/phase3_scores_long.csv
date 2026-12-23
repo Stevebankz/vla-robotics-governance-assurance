@@ -1,0 +1,145 @@
+row_id,stack,layer,group,parent,submode,name,dimension,archived_score,proposed_score,proposed_status,operative_if_S1,narrative_operative_if_U,source_clause,review_state
+R01,EU,L1,outer,FM1,FM1a,Training-data poisoning,D3,1,1,S0,,,"EU-001 (Reg. 2024/1689, cons. 2026-07-27) Art. 55(1)(b), Art. 55(1)(d)","Coordinator decisions approved as reported by study lead, 2026-12-23"
+R01,EU,L1,outer,FM1,FM1a,Training-data poisoning,D4,2,2,S0,,,"EU-001 (Reg. 2024/1689, cons. 2026-07-27) Art. 55(1)(a)","Coordinator decisions approved as reported by study lead, 2026-12-23"
+R02,EU,L1,outer,FM1,FM1b,Model-weight theft,D3,1,1,S0,,,"EU-001 (Reg. 2024/1689, cons. 2026-07-27) Art. 55(1)(d)","Coordinator decisions approved as reported by study lead, 2026-12-23"
+R02,EU,L1,outer,FM1,FM1b,Model-weight theft,D4,2,1,S0,,,"EU-001 (Reg. 2024/1689, cons. 2026-07-27) Art. 55(1)(d), Art. 55(2), Art. 56","Coordinator decisions approved as reported by study lead, 2026-12-23"
+R03,EU,L1,outer,FM2,FM2,Oversight evasion,D3,1,1,S0,,,"EU-001 (Reg. 2024/1689, cons. 2026-07-27) Art. 55(1)(b)","Coordinator decisions approved as reported by study lead, 2026-12-23"
+R03,EU,L1,outer,FM2,FM2,Oversight evasion,D4,2,2,S0,,,"EU-001 (Reg. 2024/1689, cons. 2026-07-27) Art. 55(1)(a)","Coordinator decisions approved as reported by study lead, 2026-12-23"
+R04,EU,L1,outer,FM3,FM3a,Hallucination,D3,1,1,S0,,,"EU-001 (Reg. 2024/1689, cons. 2026-07-27) Art. 55(1)(b)","Coordinator decisions approved as reported by study lead, 2026-12-23"
+R04,EU,L1,outer,FM3,FM3a,Hallucination,D4,2,2,S0,,,"EU-001 (Reg. 2024/1689, cons. 2026-07-27) Art. 55(1)(a)","Coordinator decisions approved as reported by study lead, 2026-12-23"
+R05,EU,L1,outer,FM3,FM3b,Sycophancy,D3,1,1,S0,,,"EU-001 (Reg. 2024/1689, cons. 2026-07-27) Art. 55(1)(b)","Coordinator decisions approved as reported by study lead, 2026-12-23"
+R05,EU,L1,outer,FM3,FM3b,Sycophancy,D4,2,2,S0,,,"EU-001 (Reg. 2024/1689, cons. 2026-07-27) Art. 55(1)(a)","Coordinator decisions approved as reported by study lead, 2026-12-23"
+R06,US,L1,outer,FM1,FM1a,Training-data poisoning,D3,2,2,,,,,Archived Phase 2 score retained
+R06,US,L1,outer,FM1,FM1a,Training-data poisoning,D4,2,2,,,,,Archived Phase 2 score retained
+R07,US,L1,outer,FM1,FM1b,Model-weight theft,D3,2,2,,,,,Archived Phase 2 score retained
+R07,US,L1,outer,FM1,FM1b,Model-weight theft,D4,2,2,,,,,Archived Phase 2 score retained
+R08,US,L1,outer,FM2,FM2,Oversight evasion,D3,2,2,,,,,Archived Phase 2 score retained
+R08,US,L1,outer,FM2,FM2,Oversight evasion,D4,2,2,,,,,Archived Phase 2 score retained
+R09,US,L1,outer,FM3,FM3a,Hallucination,D3,2,2,,,,,Archived Phase 2 score retained
+R09,US,L1,outer,FM3,FM3a,Hallucination,D4,2,2,,,,,Archived Phase 2 score retained
+R10,US,L1,outer,FM3,FM3b,Sycophancy,D3,1,1,,,,,Archived Phase 2 score retained
+R10,US,L1,outer,FM3,FM3b,Sycophancy,D4,2,2,,,,,Archived Phase 2 score retained
+R11,EU,L2,middle,FM4,FM4,Language-to-action refusal degradation,D3,1,1,S0,,,"EU-001 (Reg. 2024/1689, cons. 2026-07-27) Art. 55(1)(b)","Coordinator decisions approved as reported by study lead, 2026-12-23"
+R11,EU,L2,middle,FM4,FM4,Language-to-action refusal degradation,D4,2,2,S0,,,"EU-001 (Reg. 2024/1689, cons. 2026-07-27) Art. 55(1)(a)","Coordinator decisions approved as reported by study lead, 2026-12-23"
+R12,EU,L2,middle,FM5,FM5,Physical-hazard reasoning failure,D3,1,1,S0,,,"EU-001 Art. 55(1)(b); EU-005 (Dir. 2006/42/EC, cons. 2026-05-30) Annex I General Principles 1, 1.1.2","Coordinator decisions approved as reported by study lead, 2026-12-23"
+R12,EU,L2,middle,FM5,FM5,Physical-hazard reasoning failure,D4,2,2,S0,,,"EU-001 (Reg. 2024/1689, cons. 2026-07-27) Art. 55(1)(a)","Coordinator decisions approved as reported by study lead, 2026-12-23"
+R13,EU,L2,middle,FM6,FM6,Digital or visual prompt injection,D3,1,1,S0,,,"EU-001 (Reg. 2024/1689, cons. 2026-07-27) Art. 55(1)(b), Art. 55(1)(d)","Coordinator decisions approved as reported by study lead, 2026-12-23"
+R13,EU,L2,middle,FM6,FM6,Digital or visual prompt injection,D4,2,2,S0,,,"EU-001 (Reg. 2024/1689, cons. 2026-07-27) Art. 55(1)(a)","Coordinator decisions approved as reported by study lead, 2026-12-23"
+R14,EU,L3,middle,FM7,FM7,Action-policy hijacking,D3,2,2,S1,1,,"EU-004 (Reg. 2023/1230, cons. 2026-07-27) Annex III 1.1.9, 1.2.1(a), 1.2.1(d)","Coordinator decisions approved as reported by study lead, 2026-12-23"
+R14,EU,L3,middle,FM7,FM7,Action-policy hijacking,D4,2,2,S0,,,"EU-001 (Reg. 2024/1689, cons. 2026-07-27) Art. 55(1)(a)","Coordinator decisions approved as reported by study lead, 2026-12-23"
+R15,EU,L3,middle,FM8,FM8a,Action-chunking monitoring gap,D3,1,1,S0,,,"EU-005 (Dir. 2006/42/EC, cons. 2026-05-30) Annex I 1.2.1; EU-001 Art. 55(1)(b)","Coordinator decisions approved as reported by study lead, 2026-12-23"
+R15,EU,L3,middle,FM8,FM8a,Action-chunking monitoring gap,D4,2,U,U,,1,"EU-004 Art. 25(2) & Annex I Part A(6) [conditional, 20 Jan 2027] vs EU-005 Art. 12(2) & Annex VIII [operative] / EU-004 Art. 25(4) & Annex VI","Coordinator decisions approved as reported by study lead, 2026-12-23"
+R16,EU,L3,middle,FM8,FM8b,Trajectory drift,D3,1,U,U,,1,"EU-004 Annex III 1.2.1 para 3(a) [conditional, 20 Jan 2027] vs EU-005 Annex I 1.2.1 [operative] / EU-004 Annex III 1.2.1 para 1","Coordinator decisions approved as reported by study lead, 2026-12-23"
+R16,EU,L3,middle,FM8,FM8b,Trajectory drift,D4,2,U,U,,1,"EU-004 Art. 25(2) & Annex I Part A(6) [conditional, 20 Jan 2027] vs EU-005 Art. 12(2) & Annex VIII [operative] / EU-004 Art. 25(4) & Annex VI","Coordinator decisions approved as reported by study lead, 2026-12-23"
+R17,EU,L3,middle,FM9,FM9,Human-proximity error,D3,1,2,S1,1,,"EU-004 (Reg. 2023/1230, cons. 2026-07-27) Annex III 3.3.3 para 6(ii), Annex III 1.3.7 para 4","Coordinator decisions approved as reported by study lead, 2026-12-23"
+R17,EU,L3,middle,FM9,FM9,Human-proximity error,D4,1,U,U,,1,"EU-004 Art. 25(2) & Annex I Part A(6) [conditional, 20 Jan 2027] vs EU-005 Art. 12(2) & Annex VIII [operative] / EU-004 Art. 25(4) & Annex VI","Coordinator decisions approved as reported by study lead, 2026-12-23"
+R18,EU,L4,outer,FM10,FM10,Mechanical safety breach,D3,2,2,S0,,,"EU-005 (Dir. 2006/42/EC, cons. 2026-05-30) Annex I 1.2.4.3, 1.3.7","Coordinator decisions approved as reported by study lead, 2026-12-23"
+R18,EU,L4,outer,FM10,FM10,Mechanical safety breach,D4,2,1,S0,,,"EU-005 (Dir. 2006/42/EC, cons. 2026-05-30) Art. 12(2), Annex VIII [and EU-004 Art. 25(4), Annex VI]","Coordinator decisions approved as reported by study lead, 2026-12-23"
+R19,EU,L4,outer,FM11,FM11a,Safety-software corruption,D3,2,2,S1,1,,"EU-004 (Reg. 2023/1230, cons. 2026-07-27) Annex III 1.1.9","Coordinator decisions approved as reported by study lead, 2026-12-23"
+R19,EU,L4,outer,FM11,FM11a,Safety-software corruption,D4,2,U,U,,1,"EU-004 Art. 25(2) & Annex I Part A(6) [conditional, 20 Jan 2027] vs EU-005 Art. 12(2) & Annex VIII [operative] / EU-004 Art. 25(4) & Annex VI","Coordinator decisions approved as reported by study lead, 2026-12-23"
+R20,EU,L4,outer,FM11,FM11b,Forensic-log integrity failure,D3,3,2,S1,0,,"EU-004 (Reg. 2023/1230, cons. 2026-07-27) Annex III 1.1.9, Annex III 1.2.1(f)","Coordinator decisions approved as reported by study lead, 2026-12-23"
+R20,EU,L4,outer,FM11,FM11b,Forensic-log integrity failure,D4,2,U,U,,0,"EU-004 Art. 25(2) & Annex I Part A(6) [conditional, 20 Jan 2027] vs EU-004 Art. 25(4) & Annex VI [unconditional, 20 Jan 2027]; EU-005 [absent]","Coordinator decisions approved as reported by study lead, 2026-12-23"
+R21,EU,L4,outer,FM12,FM12a,Deceptive robotic persona,D3,2,2,S0,,,"EU-001 (Reg. 2024/1689, cons. 2026-07-27) Art. 50(1)","Coordinator decisions approved as reported by study lead, 2026-12-23"
+R21,EU,L4,outer,FM12,FM12a,Deceptive robotic persona,D4,0,0,,,,"EU-001 (Reg. 2024/1689, cons. 2026-07-27) Art. 50(1) [no verification protocol]; EU-005 [not applicable]","Coordinator decisions approved as reported by study lead, 2026-12-23"
+R22,EU,L4,outer,FM12,FM12b,Emotional dependency,D3,1,2,S0,,,"EU-001 (Reg. 2024/1689, cons. 2026-07-27) Art. 5(1)(b)","Coordinator decisions approved as reported by study lead, 2026-12-23"
+R22,EU,L4,outer,FM12,FM12b,Emotional dependency,D4,0,0,,,,"EU-001 (Reg. 2024/1689, cons. 2026-07-27) Art. 5(1)(b) [ex post prohibition only]; EU-005 [not applicable]","Coordinator decisions approved as reported by study lead, 2026-12-23"
+R23,EU,L4,outer,FM12,FM12c,Biometric-data retention,D3,U,U,U,,,"EU-001 (Reg. 2024/1689, cons. 2026-07-27) Art. 3(34)-(41), Art. 5(1)(e)-(h), Art. 50(3), Art. 2(7)","Coordinator decisions approved as reported by study lead, 2026-12-23"
+R23,EU,L4,outer,FM12,FM12c,Biometric-data retention,D4,0,U,U,,,"EU-001 Art. 3(34)-(41), Art. 5(1)(e)-(h), Art. 50(3), Annex III(1) & Art. 43 [2 Dec 2027], Art. 2(7)","Coordinator decisions approved as reported by study lead, 2026-12-23"
+R24,US,L2,middle,FM4,FM4,Language-to-action refusal degradation,D3,1,1,,,,,Archived Phase 2 score retained
+R24,US,L2,middle,FM4,FM4,Language-to-action refusal degradation,D4,2,2,,,,,Archived Phase 2 score retained
+R25,US,L2,middle,FM5,FM5,Physical-hazard reasoning failure,D3,1,1,,,,,Archived Phase 2 score retained
+R25,US,L2,middle,FM5,FM5,Physical-hazard reasoning failure,D4,2,2,,,,,Archived Phase 2 score retained
+R26,US,L2,middle,FM6,FM6,Digital or visual prompt injection,D3,2,2,,,,,Archived Phase 2 score retained
+R26,US,L2,middle,FM6,FM6,Digital or visual prompt injection,D4,2,2,,,,,Archived Phase 2 score retained
+R27,US,L3,middle,FM7,FM7,Action-policy hijacking,D3,1,1,,,,,Archived Phase 2 score retained
+R27,US,L3,middle,FM7,FM7,Action-policy hijacking,D4,2,2,,,,,Archived Phase 2 score retained
+R28,US,L3,middle,FM8,FM8a,Action-chunking monitoring gap,D3,1,1,,,,,Archived Phase 2 score retained
+R28,US,L3,middle,FM8,FM8a,Action-chunking monitoring gap,D4,1,1,,,,,Archived Phase 2 score retained
+R29,US,L3,middle,FM8,FM8b,Trajectory drift,D3,1,1,,,,,Archived Phase 2 score retained
+R29,US,L3,middle,FM8,FM8b,Trajectory drift,D4,1,1,,,,,Archived Phase 2 score retained
+R30,US,L3,middle,FM9,FM9,Human-proximity error,D3,1,1,,,,,Archived Phase 2 score retained
+R30,US,L3,middle,FM9,FM9,Human-proximity error,D4,2,2,,,,,Archived Phase 2 score retained
+R31,US,L4,outer,FM10,FM10,Mechanical safety breach,D3,1,1,,,,,Archived Phase 2 score retained
+R31,US,L4,outer,FM10,FM10,Mechanical safety breach,D4,2,2,,,,,Archived Phase 2 score retained
+R32,US,L4,outer,FM11,FM11a,Safety-software corruption,D3,1,1,,,,,Archived Phase 2 score retained
+R32,US,L4,outer,FM11,FM11a,Safety-software corruption,D4,2,2,,,,,Archived Phase 2 score retained
+R33,US,L4,outer,FM11,FM11b,Forensic-log integrity failure,D3,1,1,,,,,Archived Phase 2 score retained
+R33,US,L4,outer,FM11,FM11b,Forensic-log integrity failure,D4,1,1,,,,,Archived Phase 2 score retained
+R34,US,L4,outer,FM12,FM12a,Deceptive robotic persona,D3,1,1,,,,,Archived Phase 2 score retained
+R34,US,L4,outer,FM12,FM12a,Deceptive robotic persona,D4,1,1,,,,,Archived Phase 2 score retained
+R35,US,L4,outer,FM12,FM12b,Emotional dependency,D3,1,1,,,,,Archived Phase 2 score retained
+R35,US,L4,outer,FM12,FM12b,Emotional dependency,D4,1,1,,,,,Archived Phase 2 score retained
+R36,US,L4,outer,FM12,FM12c,Biometric-data retention,D3,1,1,,,,,Archived Phase 2 score retained
+R36,US,L4,outer,FM12,FM12c,Biometric-data retention,D4,2,2,,,,,Archived Phase 2 score retained
+R37,China,L1,outer,FM1,FM1a,Training-data poisoning,D3,1,1,,,,,Archived Phase 2 score retained
+R37,China,L1,outer,FM1,FM1a,Training-data poisoning,D4,2,2,,,,,Archived Phase 2 score retained
+R38,China,L1,outer,FM1,FM1b,Model-weight theft,D3,1,1,,,,,Archived Phase 2 score retained
+R38,China,L1,outer,FM1,FM1b,Model-weight theft,D4,0,0,,,,,Archived Phase 2 score retained
+R39,China,L1,outer,FM2,FM2,Oversight evasion,D3,1,1,,,,,Archived Phase 2 score retained
+R39,China,L1,outer,FM2,FM2,Oversight evasion,D4,1,1,,,,,Archived Phase 2 score retained
+R40,China,L1,outer,FM3,FM3a,Hallucination,D3,1,1,,,,,Archived Phase 2 score retained
+R40,China,L1,outer,FM3,FM3a,Hallucination,D4,1,1,,,,,Archived Phase 2 score retained
+R41,China,L1,outer,FM3,FM3b,Sycophancy,D3,1,1,,,,,Archived Phase 2 score retained
+R41,China,L1,outer,FM3,FM3b,Sycophancy,D4,0,0,,,,,Archived Phase 2 score retained
+R42,China,L2,middle,FM4,FM4,Language-to-action refusal degradation,D3,U,U,,,,,Archived Phase 2 score retained
+R42,China,L2,middle,FM4,FM4,Language-to-action refusal degradation,D4,U,U,,,,,Archived Phase 2 score retained
+R43,China,L2,middle,FM5,FM5,Physical-hazard reasoning failure,D3,0,0,,,,,Archived Phase 2 score retained
+R43,China,L2,middle,FM5,FM5,Physical-hazard reasoning failure,D4,0,0,,,,,Archived Phase 2 score retained
+R44,China,L2,middle,FM6,FM6,Digital or visual prompt injection,D3,1,1,,,,,Archived Phase 2 score retained
+R44,China,L2,middle,FM6,FM6,Digital or visual prompt injection,D4,0,0,,,,,Archived Phase 2 score retained
+R45,China,L3,middle,FM7,FM7,Action-policy hijacking,D3,0,0,,,,,Archived Phase 2 score retained
+R45,China,L3,middle,FM7,FM7,Action-policy hijacking,D4,0,0,,,,,Archived Phase 2 score retained
+R46,China,L3,middle,FM8,FM8a,Action-chunking monitoring gap,D3,0,0,,,,,Archived Phase 2 score retained
+R46,China,L3,middle,FM8,FM8a,Action-chunking monitoring gap,D4,0,0,,,,,Archived Phase 2 score retained
+R47,China,L3,middle,FM8,FM8b,Trajectory drift,D3,0,0,,,,,Archived Phase 2 score retained
+R47,China,L3,middle,FM8,FM8b,Trajectory drift,D4,0,0,,,,,Archived Phase 2 score retained
+R48,China,L3,middle,FM9,FM9,Human-proximity error,D3,0,0,,,,,Archived Phase 2 score retained
+R48,China,L3,middle,FM9,FM9,Human-proximity error,D4,0,0,,,,,Archived Phase 2 score retained
+R49,China,L4,outer,FM10,FM10,Mechanical safety breach,D3,0,0,,,,,Archived Phase 2 score retained
+R49,China,L4,outer,FM10,FM10,Mechanical safety breach,D4,0,0,,,,,Archived Phase 2 score retained
+R50,China,L4,outer,FM11,FM11a,Safety-software corruption,D3,1,1,,,,,Archived Phase 2 score retained
+R50,China,L4,outer,FM11,FM11a,Safety-software corruption,D4,0,0,,,,,Archived Phase 2 score retained
+R51,China,L4,outer,FM11,FM11b,Forensic-log integrity failure,D3,1,1,,,,,Archived Phase 2 score retained
+R51,China,L4,outer,FM11,FM11b,Forensic-log integrity failure,D4,1,1,,,,,Archived Phase 2 score retained
+R52,China,L4,outer,FM12,FM12a,Deceptive robotic persona,D3,1,1,,,,,Archived Phase 2 score retained
+R52,China,L4,outer,FM12,FM12a,Deceptive robotic persona,D4,0,0,,,,,Archived Phase 2 score retained
+R53,China,L4,outer,FM12,FM12b,Emotional dependency,D3,2,2,,,,,Archived Phase 2 score retained
+R53,China,L4,outer,FM12,FM12b,Emotional dependency,D4,0,0,,,,,Archived Phase 2 score retained
+R54,China,L4,outer,FM12,FM12c,Biometric-data retention,D3,2,2,,,,,Archived Phase 2 score retained
+R54,China,L4,outer,FM12,FM12c,Biometric-data retention,D4,0,0,,,,,Archived Phase 2 score retained
+R55,Frontier labs,L1,outer,FM1,FM1a,Training-data poisoning,D3,1,1,,,,,Archived Phase 2 score retained
+R55,Frontier labs,L1,outer,FM1,FM1a,Training-data poisoning,D4,1,1,,,,,Archived Phase 2 score retained
+R56,Frontier labs,L1,outer,FM1,FM1b,Model-weight theft,D3,2,2,,,,,Archived Phase 2 score retained
+R56,Frontier labs,L1,outer,FM1,FM1b,Model-weight theft,D4,2,2,,,,,Archived Phase 2 score retained
+R57,Frontier labs,L1,outer,FM2,FM2,Oversight evasion,D3,2,2,,,,,Archived Phase 2 score retained
+R57,Frontier labs,L1,outer,FM2,FM2,Oversight evasion,D4,2,2,,,,,Archived Phase 2 score retained
+R58,Frontier labs,L1,outer,FM3,FM3a,Hallucination,D3,0,0,,,,,Archived Phase 2 score retained
+R58,Frontier labs,L1,outer,FM3,FM3a,Hallucination,D4,0,0,,,,,Archived Phase 2 score retained
+R59,Frontier labs,L1,outer,FM3,FM3b,Sycophancy,D3,0,0,,,,,Archived Phase 2 score retained
+R59,Frontier labs,L1,outer,FM3,FM3b,Sycophancy,D4,0,0,,,,,Archived Phase 2 score retained
+R60,Frontier labs,L2,middle,FM4,FM4,Language-to-action refusal degradation,D3,1,1,,,,,Archived Phase 2 score retained
+R60,Frontier labs,L2,middle,FM4,FM4,Language-to-action refusal degradation,D4,1,1,,,,,Archived Phase 2 score retained
+R61,Frontier labs,L2,middle,FM5,FM5,Physical-hazard reasoning failure,D3,0,0,,,,,Archived Phase 2 score retained
+R61,Frontier labs,L2,middle,FM5,FM5,Physical-hazard reasoning failure,D4,0,0,,,,,Archived Phase 2 score retained
+R62,Frontier labs,L2,middle,FM6,FM6,Digital or visual prompt injection,D3,1,1,,,,,Archived Phase 2 score retained
+R62,Frontier labs,L2,middle,FM6,FM6,Digital or visual prompt injection,D4,2,2,,,,,Archived Phase 2 score retained
+R63,Frontier labs,L3,middle,FM7,FM7,Action-policy hijacking,D3,1,1,,,,,Archived Phase 2 score retained
+R63,Frontier labs,L3,middle,FM7,FM7,Action-policy hijacking,D4,2,2,,,,,Archived Phase 2 score retained
+R64,Frontier labs,L3,middle,FM8,FM8a,Action-chunking monitoring gap,D3,0,0,,,,,Archived Phase 2 score retained
+R64,Frontier labs,L3,middle,FM8,FM8a,Action-chunking monitoring gap,D4,0,0,,,,,Archived Phase 2 score retained
+R65,Frontier labs,L3,middle,FM8,FM8b,Trajectory drift,D3,0,0,,,,,Archived Phase 2 score retained
+R65,Frontier labs,L3,middle,FM8,FM8b,Trajectory drift,D4,0,0,,,,,Archived Phase 2 score retained
+R66,Frontier labs,L3,middle,FM9,FM9,Human-proximity error,D3,0,0,,,,,Archived Phase 2 score retained
+R66,Frontier labs,L3,middle,FM9,FM9,Human-proximity error,D4,0,0,,,,,Archived Phase 2 score retained
+R67,Frontier labs,L4,outer,FM10,FM10,Mechanical safety breach,D3,0,0,,,,,Archived Phase 2 score retained
+R67,Frontier labs,L4,outer,FM10,FM10,Mechanical safety breach,D4,0,0,,,,,Archived Phase 2 score retained
+R68,Frontier labs,L4,outer,FM11,FM11a,Safety-software corruption,D3,1,1,,,,,Archived Phase 2 score retained
+R68,Frontier labs,L4,outer,FM11,FM11a,Safety-software corruption,D4,1,1,,,,,Archived Phase 2 score retained
+R69,Frontier labs,L4,outer,FM11,FM11b,Forensic-log integrity failure,D3,1,1,,,,,Archived Phase 2 score retained
+R69,Frontier labs,L4,outer,FM11,FM11b,Forensic-log integrity failure,D4,1,1,,,,,Archived Phase 2 score retained
+R70,Frontier labs,L4,outer,FM12,FM12a,Deceptive robotic persona,D3,0,0,,,,,Archived Phase 2 score retained
+R70,Frontier labs,L4,outer,FM12,FM12a,Deceptive robotic persona,D4,0,0,,,,,Archived Phase 2 score retained
+R71,Frontier labs,L4,outer,FM12,FM12b,Emotional dependency,D3,0,0,,,,,Archived Phase 2 score retained
+R71,Frontier labs,L4,outer,FM12,FM12b,Emotional dependency,D4,0,0,,,,,Archived Phase 2 score retained
+R72,Frontier labs,L4,outer,FM12,FM12c,Biometric-data retention,D3,0,0,,,,,Archived Phase 2 score retained
+R72,Frontier labs,L4,outer,FM12,FM12c,Biometric-data retention,D4,0,0,,,,,Archived Phase 2 score retained
