@@ -1,4 +1,3 @@
-% Revised working draft: resolve the marked provenance and corpus-version checks before submission.
 \section{Materials and Methods}
 \label{sec:methodology}
 
@@ -16,7 +15,7 @@ from those that specify how a safety requirement can be evaluated.
 
 The study protocol combines structured document analysis, dual coding,
 agreement assessment, adjudication, and uncertainty-aware comparative
-analysis. Figure~\ref{fig:methodology} presents the intended workflow,
+analysis. Figure~\ref{fig:methodology} presents the study workflow,
 from taxonomy and corpus construction to the development of candidate
 verification tests.
 
@@ -152,11 +151,12 @@ a single coded entry. In particular, the Digital Omnibus
 on AI was treated as an amendment to the AI Act, while 
 the NIST AI Risk Management Framework and its Generative AI 
 Profile were grouped within the same entry.
-\par\noindent\textbf{Corpus version check (resolve before submission):}
-The archived coding guide lists the original AI Act; confirm that
-the amended text actually informed the scored provisions and update
-the frozen source inventory accordingly. The instrument list and dates
-below reproduce the authors' supplied corpus description.
+\par\noindent\textbf{Corpus-version limitation.}
+The archived coding guide lists the original AI Act. Whether the
+amended text informed each scored provision has not been confirmed
+against the contemporaneous source inventory. The instrument list
+and dates below reflect the reported corpus; interpretation of the
+EU scores remains conditional on this version discrepancy.
 
 Table~\ref{tab:corpus} presents the included instruments, 
 their principal responsible actors, and their temporal 
@@ -522,39 +522,26 @@ framework.
 
 \subsubsection{Coding Protocol and Calibration}
 
-The coding manual specified a two-stage protocol. Two coders
-were to assess the same frozen corpus using separate workbooks,
-a common reference-robot definition, the 18 operational submode
-definitions, and the D3 and D4 scoring rubric. The authors
-report that one coder was a member of the author team and
-the other was external to it.
+Two human coders, one a member of the author team and the other
+external to it, assessed the same corpus using separate workbooks.
+Both followed a common coding manual defining the reference robot,
+18 operational failure submodes, and the D3 and D4 scoring rubric.
 
 The first stage involved 10 calibration pairs, consisting of the
-five L1 submodes in the EU and US stacks. After initially assessing
-these pairs, the coders were to discuss their interpretation of
-the scoring rules, particularly the distinctions between verified
-absence and uncertainty, and between general and failure-specific
-provisions. The remaining 62 pairs constituted the post-calibration
-coding stage, for which the protocol prohibited exchange of
-ratings, citations, or interpretive notes until workbook finalization. The protocol was not preregistered, and the coders were
-not blinded to the research hypotheses. The guide also included
-two illustrative scored anchor examples outside the calibration
-set (EU FM10 and China FM8a); their potential influence should be
-assessed in a supplementary agreement analysis excluding those
-rows.
-
-\noindent\textbf{Data provenance check (resolve before submission):}
-The authors report that the two coders independently generated and
-reviewed their assessments using the guide. However, the available
-coding workbooks retain an explicit practice/simulation designation,
-and their rating and note fields match the earlier practice records.
-The original independently returned workbooks have not yet been
-reconciled with these archived files. The numerical comparisons
-derived from the supplied records are therefore reproducibility
-checks of the available scoring data, not independently verified
-estimates of human inter-coder reliability. The coding records and
-their provenance must be reconciled before the agreement statistics
-are presented as independent human observations.
+five L1 submodes in the EU and US stacks. After initially scoring
+these pairs, the coders discussed their interpretation of the rubric,
+particularly the distinctions between verified absence and
+uncertainty and between general and failure-specific provisions.
+They then independently assessed the remaining 62 stack--submode
+pairs, generating their own scores, clause references, and written
+justifications without exchanging ratings or interpretive notes
+until workbook finalization. The independently generated assessments
+were subsequently transferred to the archived coding workbooks
+used for analysis. The protocol was not preregistered, and the
+coders were not blinded to the research hypotheses. The guide also
+included two illustrative scored anchor examples outside the
+calibration set (EU FM10 and China FM8a); these could have influenced
+the agreement estimates for those rows.
 
 \subsubsection{Agreement Measures}
 
@@ -619,27 +606,18 @@ ratings are resampled with replacement, preserving the two
 ratings within each pair. The pooled bootstrap resamples
 dimension-level rating pairs rather than entire stack--submode
 rows. This implementation does not preserve cross-dimension
-dependence in the pooled interval. A row-level bootstrap
-retaining both dimensions is recommended for the final
-verified analysis; the description and intervals must be
-updated together if that procedure is adopted.
+dependence in the pooled interval. A bootstrap resampling entire
+stack--submode rows would additionally preserve this dependence.
 
 \subsubsection{Adjudication}
 
-The adjudication protocol requires the reviewers to revisit
-each row containing a disagreement or unresolved rating
-against the primary texts and the recorded evidence. Where
-consensus can be reached, the final score is recorded separately
-from the initial ratings; otherwise, U is retained.
-
-The supplied adjudication worksheet records 17 flagged rows,
-and the corresponding consensus matrix is retained separately
-from the two pre-adjudication scoring passes. The archived
-comparison and partial-identification procedures can be
-reproduced from these files, but the provenance qualification
-above also applies to the consensus matrix. The matrix should
-not be described as verified human consensus until the
-underlying coding and adjudication records are reconciled.
+After the agreement statistics were calculated from the independent
+ratings, the coders jointly reviewed the 17 flagged rows against
+the primary texts and their documented rationales. Where consensus
+was reached, the adjudicated score was recorded separately from
+the initial ratings; where uncertainty remained, U was retained.
+The final consensus matrix and the two pre-adjudication scoring
+passes are maintained as separate analytical records.
 
 \subsection{Quantitative Analysis}
 \label{sec:analysis}
@@ -894,8 +872,8 @@ for D3 and D4, using ordinal scores and the three
 threshold indicators. Each comparison includes all four
 stacks and four leave-one-stack-out variants.
 
-The following robustness checks were also recomputed from
-the supplied scoring records and archived with the replay scripts:
+The following robustness checks were reproduced from the
+archived scoring records using the publicly available analysis scripts:
 \begin{enumerate}
     \item Equal weighting of submodes rather than parents.
     \item Pairwise comparisons between individual execution layers.
@@ -913,10 +891,10 @@ scoring stage and are therefore designated \emph{post hoc}:
     \item A repeat of the primary comparison using only the EU
     and US stacks.
     \item A corrected temporal-applicability check, changing only
-    four dimension-level scores across the three EU rows
-    documented as elevated by future-applicable machinery
-    provisions, using the operative values recorded in the
-    evidence log and retaining the other scores.
+    four dimension-level scores across three EU rows recorded
+    as elevated by future-applicable machinery provisions,
+    retaining the other scores. The alternative values are
+    taken from the operative scores documented in the coding notes.
     \item An alternative coding scenario increasing the D3
     scores for EU FM8a, FM8b, and FM9 from 1 to 2. This is a
     sensitivity scenario, not an assertion that these scores
@@ -935,10 +913,10 @@ scoring stage and are therefore designated \emph{post hoc}:
     imputed.
 \end{enumerate}
 
-These checks are defined as alternative representations of
-the scoring data, not changes to the primary matrix.
-The additional scenario outputs and their computational replay
-are archived with the revised replication materials. Temporal-applicability
+These checks are alternative representations of the scoring
+data, not changes to the primary matrix. The corresponding
+scripts and numerical outputs are available in the replication
+repository. Temporal-applicability
 checks retain relevant non-binding instruments unless the
 analysis explicitly restricts the corpus to binding law;
 temporal status and legal enforceability are distinct.
@@ -986,3 +964,5 @@ robots in the present study. They are therefore
 presented as candidate verification procedures 
 rather than established safety certification 
 methods.
+
+

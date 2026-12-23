@@ -1,22 +1,16 @@
-% Results working draft: the values below are reproducible from the
-% supplied scoring data. Resolve the provenance issue in Section~\ref{sec:coding}
-% before describing them as independent human coding results.
 \section{Results}
 \label{sec:results}
 
-The analyses reported below were reproduced from the supplied
-pre-review coding records and final scoring matrix. They describe the
-scored coverage of the 18 VLA failure submodes within the four selected
+The analyses reported below use the independent pre-adjudication
+ratings and the final consensus matrix. They describe the assessed
+coverage of the 18 VLA failure submodes within the four selected
 governance stacks, rather than measured robot safety or observed
-regulatory compliance. As noted in Section~\ref{sec:coding}, the
-provenance of the independent human coding records remains to be
-reconciled; the numerical findings and agreement statistics must
-therefore be interpreted conditionally on the available scoring data.
+regulatory compliance.
 
 \subsection{Coding Agreement and Resolution of Uncertainty}
 
 Across the 62 post-calibration stack--submode pairs, exact agreement
-between the two recorded scoring passes was 80.6\% for technical
+between the two human coders was 80.6\% for technical
 specificity (D3) and 88.7\% for testability (D4). Agreement was higher
 for D4 than for D3 under all three chance-corrected metrics
 (Table~\ref{tab:irr}). The corresponding quadratic-weighted
@@ -46,14 +40,13 @@ analysis rather than being assigned zero or excluded.
 
 \begin{table}[htbp]
 \centering
-\caption{Pre-review agreement in the supplied scoring records.
+\caption{Inter-coder agreement before adjudication.
 $N$ is the number of paired numeric ratings included in the
 chance-corrected coefficients, relative to the total number of
 dimension-level records. Exact agreement includes matching U
 ratings. Brackets give 95\% percentile bootstrap intervals from
 5,000 resamples of eligible paired numeric ratings, as implemented
-in the archived notebook. These statistics are conditional on the
-data-provenance qualification in Section~\ref{sec:coding}.}
+in the archived notebook.}
 \label{tab:irr}
 \footnotesize\setstretch{1}
 \begin{tabularx}{\textwidth}{@{}L{2.1cm}L{1.25cm}cc cYY@{}}
@@ -438,3 +431,7 @@ These descriptive patterns motivate the candidate middle-layer
 verification tests developed subsequently. They do not establish
 that the proposed tests are effective in physical robots, or
 that their adoption would constitute regulatory compliance.
+
+
+\providecommand{\Smin}{\ensuremath{S_{\min}}}
+

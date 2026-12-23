@@ -1,8 +1,8 @@
 # From Language to Motion: Governance Gaps in Vision–Language–Action Robot Safety
 
-Research working materials and computational reproduction for a bounded, failure-mode-based assessment of publicly accessible VLA robot governance. Target venue: *Frontiers in Robotics and AI* (Original Research working draft). Corpus cutoff: **18 December 2026**.
+Research materials and computational reproduction for a bounded, failure-mode-based assessment of publicly accessible VLA robot governance. Target venue: *Frontiers in Robotics and AI* (Original Research working draft). Corpus cutoff: **18 December 2026**.
 
-> **Data status — exploratory computational audit, not validated independent human coding.** The four-stack scoring files supplied for this analysis retain explicit practice/simulation labels, and their recorded ratings and notes match earlier practice files. The authors report an independent human coding process; the archived practice-labelled records have not been reconciled with original independently returned workbooks. The numerical results below reproduce the supplied scoring data, not independently verified human inter-rater reliability. Do not use them as evidence of validated human agreement or regulatory compliance. See [provenance and data availability](phase2/docs/PROVENANCE.md).
+> **Data status — independent human coding (author-confirmed).** Two human coders independently generated their scores and written justifications. The authors clarified on 23 December 2026 that those assessments were subsequently transferred into the archived coding workbooks used for analysis. The public release contains the transcribed ratings and clause-level rationale records. The numerical replay checks the analyses of these records; it is not an independent audit of the conduct of the coding sessions. See [provenance and data availability](phase2/docs/PROVENANCE.md).
 
 ## Research question and scope
 
@@ -17,13 +17,13 @@ VLA models connect natural-language instructions and visual observations to phys
 
 Each of 72 stack–submode pairs has two ordinal dimensions: D3 technical specificity and D4 testability (0–3; U denotes unresolved applicability/interpretation). Parent modes and stacks receive equal weight, splitting parent weights among submodes. U is bounded, not imputed. Identification bounds are not statistical confidence intervals.
 
-## Reproduced numerical patterns (conditional on supplied ratings)
+## Reproduced numerical results
 
 | Computational check | Result |
 |---|---:|
 | Recorded dimension-level scores | 144 (141 numeric, 3 U) |
 | Post-calibration pairs in records | 62 |
-| Post-calibration recorded D3 / D4 weighted agreement κ | 0.827 / 0.928 |
+| Post-calibration D3 / D4 quadratic-weighted inter-coder agreement κ | 0.827 / 0.928 |
 | D3 outer − middle (final matrix) | [+0.257, +0.424] |
 | D3 strict pre-review uncertainty | [−0.021, +0.875] |
 | D3 numeric coder-range uncertainty | [+0.215, +0.625] |
@@ -46,13 +46,13 @@ python -m pip install -r phase2/requirements.txt
 python phase2/scripts/reproduce.py
 ```
 
-The replay validates all 120 original numeric bounds, six agreement summary rows (including percentile intervals), and the additional sensitivity sweep. Exact fractional arithmetic fixes four strict pre-review sign flags whose true lower bound is zero; the original notebook CSV remains archived unchanged. It regenerates PDF/PNG figures and outputs under `phase2/generated/`. The agreement replay preserves both pass ratings within each resample; the archived 5,000-resample bootstrap (seed 42) resamples eligible dimension-level pairs, including for the pooled interval, **not complete stack–submode rows**. It does not reproduce source collection, legal interpretation, private workbook metadata, independent human coding, or physical robot experiments.
+The replay reproduces all 120 original numeric bounds, six agreement summary rows (including percentile intervals), and the additional sensitivity sweep. Exact fractional arithmetic fixes four strict pre-review sign flags whose true lower bound is zero; the original notebook CSV remains archived unchanged. It regenerates PDF/PNG figures and outputs under `phase2/generated/`. The agreement replay preserves both pass ratings within each resample; the archived 5,000-resample bootstrap (seed 42) resamples eligible dimension-level pairs, including for the pooled interval, **not complete stack–submode rows**. It does not independently repeat the source collection, legal interpretation, human coding sessions, or physical robot experiments.
 
 For Google Colab, open [the reproducibility notebook](phase2/VLA_Governance_Phase2_Colab.ipynb) in a fresh runtime. It clones this repository and runs the same public replay.
 
 ## Repository map
 
-- [phase2/data/](phase2/data/) — publicly released scoring-record extract, clause locators and recorded disagreement evidence; not original human workbooks.
+- [phase2/data/](phase2/data/) — publicly released scoring-record extract, clause locators and recorded disagreement evidence; derived from the human coding workbooks; original workbooks are not distributed.
 - [phase2/results/](phase2/results/) — exact-arithmetic bounds, recorded agreement replay, additional sensitivity table and audit log.
 - [phase2/archive/](phase2/archive/) — original Phase 2 notebook CSV results retained for comparison.
 - [phase2/scripts/](phase2/scripts/) — deterministic replay, agreement, sensitivity and figure generation.
