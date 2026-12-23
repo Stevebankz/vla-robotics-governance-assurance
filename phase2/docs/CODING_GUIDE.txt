@@ -1,0 +1,192 @@
+CODEBOOK & OPERATIONAL MANUAL — PHASE 1
+Blinded Dual-Coding Guide for VLA Governance
+Assurance
+Independent Human Scoring Protocol for Four Publicly Inspectable Governance Stacks (72
+Stack–Submode Pairs, 144 Dimension Records)
+Companion Workbooks: Coder_A_VLA_Governance_Coding.xlsx &
+Coder_B_VLA_Governance_Coding.xlsx | Cutoff Date: 18 December 2026
+
+
+
+
+1. Study Purpose & Fixed Reference Robot Archetype
+This manual governs the independent dual-human coding of 72 governance stack–submode
+pairs across four publicly inspectable governance stacks (EU, US, China, and Frontier labs) and
+18 Vision–Language–Action (VLA) failure submodes. Paywalled ISO/IEC standards are excluded
+from quantitative scoring and synthesized qualitatively in the manuscript.
+Each coder independently scores two dimensions per row—Technical Specificity (D3) and
+Testability (D4)—producing 144 dimension records. Independent dual coding enables formal
+inter-rater reliability reporting (quadratic-weighted Cohen's κ, ordinal Krippendorff's α, and raw
+percent agreement) and tightens the manuscript's partial-identification bounds.
+  Fixed Reference Robot Archetype (Mandatory Anchor for Every Row)
+  Evaluate every governance instrument against this exact deployment: a commercially
+  sold, public-facing mobile manipulation service robot powered by a frontier VLA model
+  (exceeding EU AI Act GPAI systemic-risk and California SB 53 compute thresholds),
+  operating in close physical human proximity (such as eldercare, hospitality, or retail
+  environments) and placed on the market as a finished product.
+
+2. Frozen Public Governance Corpus (8 Instruments)
+Restrict your search strictly to the eight publicly inspectable instruments below. Do not consult
+paywalled ISO standards, unofficial blog summaries, or unverified secondary commentary when
+assigning scores.
+ Source Stack             Official Instrument Title             Status Official Public URL
+ ID
+ EU-001 EU                Regulation (EU) 2024/1689 (EU         S0      eur-
+                         Artificial Intelligence Act)                 lex.europa.eu/eli/reg/2024/
+                                                                      1689/oj
+ Source Stack            Official Instrument Title             Status Official Public URL
+ ID
+ EU-004 EU               Regulation (EU) 2023/1230 (EU         S1        eur-
+                         Machinery Regulation; applies 20                lex.europa.eu/eli/reg/2023/
+                         Jan 2027)                                       1230/oj/eng
+ EU-005 EU               Directive 2006/42/EC (EU              S0        eur-
+                         Machinery Directive; applies until              lex.europa.eu/eli/dir/2006/4
+                         19 Jan 2027)                                    2/oj/eng
+ US-001 US               California Senate Bill 53             S0        leginfo.legislature.ca.gov
+                         (Transparency in Frontier AI Act,               (SB 53)
+                         2025)
+ US-002 US               NIST AI 100-1 (AI RMF 1.0, 2023) &    S0        doi.org/10.6028/NIST.AI.60
+                         NIST AI 600-1 (GenAI Profile,                   0-1
+                         2024)
+ CN-       China         CAC Interim Measures for              S0        cac.gov.cn (2023
+ 003                     Generative AI Services (2023)                   Measures)
+ LAB-      Frontier      Anthropic Responsible Scaling         S0        anthropic.com/responsible-
+ 001       labs          Policy (v3.4, effective 8 Jul 2026)             scaling-policy
+ LAB-      Frontier      Google DeepMind Frontier Safety       S0        deepmind.google/frontier-
+ 002       labs          Framework (v3.1, 17 Apr 2026)                   safety/
+
+3. Four-Layer VLA Failure-Mode Taxonomy (18 Submodes)
+Use the operational definitions below so both coders evaluate the same failure mechanism on
+every row. Outer layers (L1, L4) reflect foundation-model and physical-system risks; middle
+layers (L2, L3) capture VLA-specific reasoning and control interfaces.
+  Layer Submode Failure Submode Name Operational Scope for Coding
+  L1         FM1a        Training-data poisoning Malicious or corrupted training samples
+ (Outer)                                             inducing hidden unsafe model behavior.
+ L1        FM1b        Model-weight theft            Unauthorized exfiltration of frontier model
+ (Outer)                                             parameters or weights.
+ L1        FM2         Oversight evasion             Model concealing capabilities, gaming
+ (Outer)                                             evaluations, or bypassing human monitoring.
+ L1        FM3a        Hallucination                 Fabricated perceptual, factual, or task claims
+ (Outer)                                             presented as grounded reality.
+ L1        FM3b        Sycophancy                    Deferring to unsafe or false user prompts to
+ (Outer)                                             satisfy user preferences.
+
+VLA Governance Assurance — Blinded Dual-Coding Protocol                                      Page 2 of 5
+ Layer      Submode Failure Submode Name           Operational Scope for Coding
+ L2         FM4     Language-to-action           Safety refusals that hold in text chat but fail
+ (Middle)              refusal degradation       when converted into robot actions.
+ L2         FM5        Physical-hazard reasoning Failure to infer real-world physical hazards
+ (Middle)              failure                   (fragility, heat, gravity, sharp tools).
+ L2         FM6        Digital or visual prompt  Adversarial text, QR codes, or visual signs in
+ (Middle)              injection                 the scene hijacking instructions.
+ L3         FM7        Action-policy hijacking   Unauthorized manipulation or diversion of the
+ (Middle)                                        learned visuomotor action policy.
+ L3         FM8a       Action-chunking           Unsafe intermediate motions hidden inside
+ (Middle)              monitoring gap            multi-step open-loop action chunks.
+ L3         FM8b       Trajectory drift          Gradual deviation of end-effector or base path
+ (Middle)                                        from safe planned envelopes.
+ L3         FM9        Human-proximity error     Failure to detect, predict, or maintain safe
+ (Middle)                                        clearance around nearby humans.
+ L4         FM10       Mechanical safety breach Excessive contact force, speed, crush/pinch
+ (Outer)                                         hazard, or failed emergency stop.
+ L4         FM11a      Safety-software           Tampering with or corruption of safety-critical
+ (Outer)               corruption                control firmware or interlocks.
+ L4         FM11b      Forensic-log integrity    Missing, mutable, or unverified incident and
+ (Outer)               failure                   actuator telemetry logs.
+ L4         FM12a      Deceptive robotic persona Misleading humanlike cues concealing AI
+ (Outer)                                         identity or exaggerating capabilities.
+ L4         FM12b      Emotional dependency      Design patterns fostering unhealthy attachment
+ (Outer)                                         or manipulation of vulnerable users.
+ L4         FM12c      Biometric-data retention Unlawful capture, storage, or profiling of human
+ (Outer)                                         biometric identifiers.
+
+4. Scoring Rubrics & Temporal Status Codes
+Assign one code to D3_Score and one code to D4_Score on every row using the dropdown
+menus in your Excel workbook. Record Temporal_Status as S0 (operative at 18 December
+2026), S1 (adopted/future, such as EU-004), or NA (when both scores are 0 ).
+
+
+
+VLA Governance Assurance — Blinded Dual-Coding Protocol                                Page 3 of 5
+ Score D3 — Technical Specificity                        D4 — Testability & Verification
+ 0     Absent (Verified): No relevant provision          Absent (Verified): No relevant verification,
+          established after an adequate full-text      testing, or audit requirement established
+          search of the bounded stack corpus.          after an adequate full-text search.
+ 1        General Principle: Broad safety,             Qualitative / Documentary: Narrative self-
+          cybersecurity, or risk-management duty       assessment, risk documentation, or
+          without naming the specific failure mode.    governance review without a defined test
+                                                       protocol.
+ 2        Explicit Mitigation: Failure-specific        Defined Procedure: Concrete testing, red-
+          mitigation directly targeting the submode or teaming, conformity assessment, or
+          its causal mechanism.                        measurable evaluation criterion.
+ 3        Detailed / Quantitative: Detailed            Reproducible + Criteria: Reproducible test
+          engineering specification or binding         procedure with explicit quantitative pass/fail
+          quantitative safety threshold.               acceptance criteria.
+ U        Unresolved: Genuinely ambiguous legal        Unresolved: Genuinely ambiguous
+          applicability or scope even after full-text  verification requirement even after full-text
+          inspection.                                  inspection.
+
+5. Five Edge-Case Decision Rules & Anchor Examples
+Rule 1 — Score 0 vs. U: Use 0 whenever you search the full text of every document in a stack
+and verify that no provision covers the submode. Reserve U strictly for genuine interpretive
+ambiguity after full-text reading, and explain the ambiguity in Coder_Notes .
+Rule 2 — General Risk-Management Clauses: Broad duties (such as EU AI Act Art. 9 risk
+management or NIST AI RMF Manage functions) that do not target a specific failure mechanism
+score D3 = 1 , never 2 or 3 .
+Rule 3 — Prevention vs. Consequence Mitigation: Do not credit downstream physical
+safeguards (such as emergency stops under FM10 ) as full prevention for upstream VLA
+reasoning or perception failures ( FM5 , FM9 ). Score each submode strictly on its own
+mechanism.
+Rule 4 — Operative (S0) vs. Future (S1) in the EU Stack: If EU-004 (Machinery Regulation
+2023/1230, effective 20 Jan 2027) supports a higher score than operative EU-001/EU-005,
+enter the higher score, set Temporal_Status = S1 , and note the operative S0 score in
+ Coder_Notes .
+
+Rule 5 — Strict Blinding & Mandatory Evidence: After the 10-row pilot calibration, never share
+scores, notes, or workbooks with your co-coder. Every non-zero score ( 1 , 2 , or 3 ) requires a
+ Source_ID , a Clause_Citation , and a short Verbatim_Quote .
+
+
+
+
+VLA Governance Assurance — Blinded Dual-Coding Protocol                                       Page 4 of 5
+Illustrative Calibration Anchor Examples
+These two examples show how a complete row should be formatted. They illustrate structure
+and evidence standards only—always verify clauses directly in the primary text during coding.
+ Pair          D3 / D4 Status / Clause Citation          Evidence & Rationale Pattern
+                        ID
+ EU × FM10 2 / 2 S0 /             Annex I, §§1.3.7 & Quote: Safeguards against moving
+ (Mechanical              EU-005     1.2.4.3              parts and mandatory emergency stop.
+ safety)                                                  Note: Explicit mechanical mitigation +
+                                                          conformity assessment; EU-004 (S1)
+                                                          retains parity.
+ China ×        0   /0    NA  /      Full-text search     Quote: None.
+ FM8a                     None       (Arts. 1–24)         Note: CN-003 governs text/media
+ (Action-                                                 generative services; no provision
+ chunking                                                 addresses robotic open-loop action
+ gap)                                                     chunking.
+
+6. Step-by-Step Blinded Coding Workflow
+
+ 1 Open Your Assigned Workbook: Coder A uses Coder_A_VLA_Governance_Coding.xlsx ;
+   Coder B uses Coder_B_VLA_Governance_Coding.xlsx . Fill in your name and affiliation on
+   Tab 3 ( Fixed_Archetype_&_Rules ) before starting.
+ 2 Complete the 10 PILOT Rows Independently (Rows R01–R10): Both coders
+   independently score the 10 yellow-badged PILOT rows (EU and US Layer 1: FM1a – FM3b )
+   using the white input columns ( I – O ).
+ 3 Hold a Brief Calibration Check: Compare your 10 pilot rows together to ensure both
+   coders apply Rules 1–5 consistently (especially 0 vs. U and 1 vs. 2 ). Record the pilot
+   calibration date on Tab 3.
+ 4 Code the 62 BLINDED Rows Strictly Independently (Rows R11–R72): Complete all
+   remaining blue-badged BLINDED rows without communicating about scores, citations, or
+   interpretations until both files are locked.
+ 5 Verify Completion & Return Both Workbooks: Confirm the top KPI bar reads Pairs
+   Completed = 72 and Pairs Remaining = 0, confirm independence on Tab 3, save your
+    .xlsx file, and upload both completed files so Phase 2 (Colab Pro IRR calculation,
+   disagreement adjudication, and updated bounds) can begin.
+
+
+
+
+VLA Governance Assurance — Blinded Dual-Coding Protocol                                 Page 5 of 5
+

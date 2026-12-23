@@ -1,0 +1,988 @@
+% Revised working draft: resolve the marked provenance and corpus-version checks before submission.
+\section{Materials and Methods}
+\label{sec:methodology}
+
+\subsection{Study Design}
+
+We use a comparative, failure-mode-based approach to examine the
+governance of vision--language--action (VLA) robots. The unit of
+analysis is the coverage of a specific failure mechanism within a
+governance stack, rather than the presence of general safety principles
+alone. Four publicly accessible governance stacks are evaluated against
+a common reference robot and a taxonomy of 12 parent failure modes and
+18 submodes. Technical specificity (D3) and testability (D4) are scored
+separately to distinguish provisions that address a failure mechanism
+from those that specify how a safety requirement can be evaluated.
+
+The study protocol combines structured document analysis, dual coding,
+agreement assessment, adjudication, and uncertainty-aware comparative
+analysis. Figure~\ref{fig:methodology} presents the intended workflow,
+from taxonomy and corpus construction to the development of candidate
+verification tests.
+
+\begin{figure}[htbp]
+    \centering
+    \includegraphics[width=0.96\textwidth]{VLA_Governance_Methodology.pdf}
+    \caption{Methodological workflow for assessing VLA robot governance.
+    A common reference robot anchors the assessment of 18 failure
+    submodes across four governance stacks. The coding protocol assigns
+    technical specificity (D3) and testability (D4) scores to the 72
+    stack--submode pairs. Agreement assessment, adjudication,
+    partial-identification bounds, and sensitivity analyses inform
+    the interpretation of governance gaps and candidate safety tests.}
+    \label{fig:methodology}
+\end{figure}
+
+\subsection{Failure-Mode Taxonomy}
+\label{sec:taxonomy}
+
+The failure-mode taxonomy was developed from research on 
+VLA safety evaluations, embodied AI security, learned robotic 
+control, and physical human--robot interaction 
+\citep{Haddadin2016pHRI,Guiochet2017Safety,Zhou2025BadVLA,
+Xu2026SilentDrift,Sun2026RoboHarm,Zhang2026PhysicalHarm,
+Li2026VLASafety}. Its purpose is to provide a consistent 
+analytical representation of failure mechanisms that may 
+arise during the development, deployment, and operation 
+of VLA-enabled robots.
+
+The taxonomy comprises 12 parent failure modes (FM1--FM12), 
+which are divided into 18 submodes and organized across 
+four execution layers. The layers represent analytical 
+categories rather than assumptions about the architecture 
+of a particular VLA implementation. This distinction allows 
+the framework to accommodate both end-to-end and modular 
+robotic systems.
+
+\begin{itemize}
+
+    \item \textbf{L1: Foundation model (outer layer).}
+    This layer captures safety and security failures associated 
+    with the underlying AI model, including training-data 
+    poisoning (FM1a), unauthorized model-weight theft (FM1b), 
+    oversight evasion (FM2), hallucination (FM3a), and sycophancy 
+    (FM3b), where a model defers to unsafe or misleading user 
+    instructions or assumptions.
+
+    \item \textbf{L2: Instruction interpretation and safety 
+    reasoning (middle layer).}
+    This layer concerns failures arising when instructions 
+    and environmental observations are interpreted before 
+    action selection. It includes language-to-action refusal 
+    degradation (FM4), where safety refusals established 
+    in language interaction do not prevent harmful robot 
+    behavior; physical-hazard reasoning failure (FM5); 
+    and digital or visual prompt injection (FM6).
+
+    \item \textbf{L3: Action planning and control (middle layer).}
+    This layer captures failures associated with the generation, 
+    monitoring, and execution of learned action policies. 
+    It includes action-policy hijacking (FM7), action-chunking 
+    monitoring gaps (FM8a), trajectory drift beyond a declared 
+    safe envelope (FM8b), and human-proximity errors (FM9).
+
+    \item \textbf{L4: Physical system and human interaction 
+    (outer layer).}
+    This layer encompasses failures involving the robot's 
+    physical operation, safety infrastructure, and interaction 
+    with users. It includes mechanical safety breaches (FM10), 
+    safety-software corruption (FM11a), forensic-log integrity 
+    failures (FM11b), deceptive robotic personas (FM12a), 
+    emotional dependency (FM12b), and inappropriate biometric-data 
+    retention (FM12c).
+
+\end{itemize}
+
+For the primary comparative analysis, L1 and L4 constitute 
+the outer-layer group, while L2 and L3 constitute the 
+middle-layer group. Each group contains six parent failure 
+modes, although the number of associated submodes differs. 
+Equal weighting at the parent-mode level prevents failure 
+modes with more detailed subdivisions from receiving 
+disproportionate influence in the aggregate comparison.
+
+The operational definitions of the 18 submodes were specified 
+in the coding manual to support consistent evaluation of
+the same underlying failure mechanisms. Where a governance 
+provision primarily mitigated the consequences of a failure 
+rather than its originating mechanism, the provision was 
+assigned to the corresponding failure category rather than 
+automatically credited to every upstream layer.
+
+\subsection{Governance Corpus and Reference Robot}
+\label{sec:corpus}
+
+\subsubsection{Corpus Selection}
+
+The governance corpus was constructed as a bounded, purposively 
+selected collection of publicly accessible instruments relevant 
+to frontier AI, generative AI, and machinery safety. An 
+instrument was eligible for inclusion if it satisfied the 
+following criteria:
+
+\begin{enumerate}
+
+    \item Its full text was publicly accessible without 
+    requiring a paid subscription or license.
+
+    \item It constituted enacted legislation, official 
+    national guidance, or a formal public safety policy 
+    issued by a frontier AI laboratory.
+
+    \item Its scope was directly relevant to frontier AI, 
+    generative AI, machinery, or associated safety and 
+    risk-management responsibilities.
+
+    \item Its version and temporal status could be established 
+    as of the study cutoff date of December 18, 2026.
+
+\end{enumerate}
+
+Draft instruments, superseded versions, and instruments 
+for which an authoritative full text could not be obtained 
+were excluded before coding. The identifiers assigned 
+during corpus construction were retained, which accounts 
+for gaps in their numerical sequence.
+
+The final corpus consists of eight coded entries organized 
+into four governance stacks: the European Union (EU), 
+the United States (US), China, and frontier AI laboratories 
+(Labs). Related documents were combined where they formed 
+a single coded entry. In particular, the Digital Omnibus 
+on AI was treated as an amendment to the AI Act, while 
+the NIST AI Risk Management Framework and its Generative AI 
+Profile were grouped within the same entry.
+\par\noindent\textbf{Corpus version check (resolve before submission):}
+The archived coding guide lists the original AI Act; confirm that
+the amended text actually informed the scored provisions and update
+the frozen source inventory accordingly. The instrument list and dates
+below reproduce the authors' supplied corpus description.
+
+Table~\ref{tab:corpus} presents the included instruments, 
+their principal responsible actors, and their temporal 
+status at the cutoff date.
+
+\begin{table}[htbp]
+\centering
+\caption{Governance corpus included in the quantitative 
+assessment. S0 denotes provisions or organizational 
+frameworks in effect at the cutoff date of December 18, 2026. 
+S1 denotes adopted provisions with future applicability. 
+Temporal status is distinct from legal enforceability.}
+\label{tab:corpus}
+
+\footnotesize
+\setstretch{1}
+
+\begin{tabularx}{\textwidth}
+{@{}L{1.3cm}L{1.4cm}YL{3.2cm}L{1.7cm}@{}}
+
+\toprule
+
+\textbf{Stack} &
+\textbf{ID} &
+\textbf{Instrument} &
+\textbf{Principal responsible actor(s)} &
+\textbf{Status}\\
+
+\midrule
+
+EU &
+EU-001 &
+Regulation (EU) 2024/1689 (AI Act), as amended by 
+Regulation (EU) 2026/1744 &
+GPAI model providers; AI system providers and deployers &
+S0 for relevant Arts.\ 5, 50, 51--56 \\
+
+EU &
+EU-005 &
+Directive 2006/42/EC (Machinery Directive) &
+Machinery manufacturers &
+S0 until Jan.\ 19, 2027 \\
+
+EU &
+EU-004 &
+Regulation (EU) 2023/1230 (Machinery Regulation) &
+Machinery manufacturers &
+S1 for relevant requirements from Jan.\ 20, 2027 \\
+
+US &
+US-001 &
+California Senate Bill 53 (SB~53) &
+Covered frontier AI developers &
+S0 \\
+
+US &
+US-002 &
+NIST AI 100-1 and its Generative AI Profile, 
+NIST AI 600-1 &
+AI actors; voluntary risk-management guidance &
+S0 \\
+
+China &
+CN-003 &
+Interim Measures for the Management of Generative 
+Artificial Intelligence Services (2023) &
+Public generative AI service providers &
+S0 \\
+
+Labs &
+LAB-001 &
+Anthropic Responsible Scaling Policy, Version 3.4 &
+Anthropic &
+S0 \\
+
+Labs &
+LAB-002 &
+Google DeepMind Frontier Safety Framework, Version 3.1 &
+Google DeepMind &
+S0 \\
+
+\bottomrule
+
+\end{tabularx}
+\end{table}
+
+The corpus was not intended to constitute an exhaustive 
+mapping of every instrument potentially relevant to VLA 
+robots. Two additional publicly accessible instruments 
+were identified as particularly relevant but were not 
+included in the original quantitative coding: China's 
+Interim Measures for Anthropomorphic AI Interaction 
+Services, effective from July 15, 2026 
+\citep{CAC2026Anthro}, and the EU's voluntary GPAI Code 
+of Practice \citep{GPAICode2025}. A sensitivity check for the omitted Chinese measures is defined
+in Section~\ref{sec:sensitivity_methods}. Both omissions are 
+considered when interpreting the scope and limitations 
+of the findings.
+
+Licensed standards issued by the International Organization 
+for Standardization (ISO) and the International 
+Electrotechnical Commission (IEC) were excluded from 
+quantitative coding. Their exclusion reflects the 
+public-accessibility criterion rather than an assumption 
+that such standards lack relevant safety requirements. 
+Consequently, the analysis does not treat the absence 
+of publicly accessible evidence as evidence that a 
+requirement is absent from the wider regulatory or 
+standardization system.
+
+\subsubsection{Reference Robot and Applicability Assumptions}
+
+The applicability of governance requirements depends on 
+the characteristics of the AI system, the intended 
+application, and the actors responsible for its deployment. 
+A common reference robot was therefore established to 
+provide a consistent basis for comparison across all 
+four governance stacks.
+
+The reference robot is defined as a commercially marketed, 
+public-facing mobile manipulator intended for operation 
+in environments such as eldercare facilities, hospitality 
+settings, or retail spaces. It operates in close physical 
+proximity to people and is placed on the market as a 
+finished robotic product incorporating a VLA model.
+
+For the purposes of the assessment, the underlying VLA 
+model is assumed to exceed the compute thresholds associated 
+with the EU AI Act's GPAI systemic-risk provisions and 
+California SB~53. This assumption allows upstream 
+frontier-model governance provisions to be considered 
+alongside requirements concerning the completed robotic 
+system. It does not imply that compute thresholds alone 
+establish the applicability of every provision, since 
+other statutory scope conditions and actor-specific 
+requirements remain relevant.
+
+The reference scenario is deliberately favorable to 
+foundation-model coverage. Robots incorporating smaller 
+VLA models may fall outside some frontier-model obligations, 
+potentially reducing the requirements applicable to L1.
+
+The four governance stacks differ in both scope and 
+institutional authority. EU machinery legislation 
+addresses manufacturers of physical products, while 
+frontier-model provisions primarily concern model 
+providers and developers. China's generative AI measures 
+address publicly available generative AI services, and 
+laboratory policies establish organizational commitments 
+within individual frontier AI developers.
+
+These differences are important for interpreting the 
+scores. A verified absence of a relevant provision 
+within a stack may reflect the intended scope of its 
+instruments rather than a general regulatory failure. 
+Results are therefore reported separately for each 
+governance stack as well as in aggregate.
+
+An additional sensitivity check is specified for the EU and US
+stacks only. The EU includes binding machinery 
+legislation, while the US stack includes cross-sectoral 
+voluntary risk-management guidance that can also be used 
+by downstream AI actors and system integrators.
+
+\subsection{Operationalization and Scoring Framework}
+\label{sec:scoring}
+
+\subsubsection{Unit of Analysis}
+
+The primary unit of analysis is the stack--submode pair, 
+representing the coverage of a particular VLA failure 
+submode within an entire governance stack.
+
+Crossing the four governance stacks with the 18 failure 
+submodes produces
+
+\begin{equation}
+    N_{\mathrm{pairs}} = 4 \times 18 = 72.
+\end{equation}
+
+Each pair is evaluated along two dimensions: technical 
+specificity (D3) and testability (D4). The resulting 
+number of dimension-level scoring records is
+
+\begin{equation}
+    N_{\mathrm{records}} = 72 \times 2 = 144
+\end{equation}
+
+per coding pass, or 288 initial rating decisions across two passes.
+The final matrix contains 144 dimension-level records.
+
+The dimension labels originate from a broader governance 
+assessment framework in which D1 represents applicability 
+and D2 represents enforceability. In the present study, 
+D1 and D2 are not separately assigned numerical scores. 
+Applicability is considered through the reference robot 
+and the scope of individual provisions, while legal 
+enforceability and instrument status are retained as 
+interpretive characteristics of the corpus.
+
+This approach avoids treating legislation, voluntary 
+guidance, and organizational safety policies as equivalent 
+in legal authority merely because their technical content 
+is evaluated using the same scoring scale.
+
+\subsubsection{Technical Specificity and Testability}
+
+Technical specificity assesses the extent to which a 
+governance provision addresses a particular failure 
+mechanism or establishes a corresponding engineering 
+requirement. Testability assesses whether the provision 
+specifies a procedure or criterion through which the 
+relevant requirement can be evaluated.
+
+Both dimensions are assessed using an ordinal scale 
+ranging from 0 to 3. An additional category, U, denotes 
+an unresolved interpretation or applicability question.
+
+Table~\ref{tab:scoring_rubric} presents the operational 
+scoring criteria used by both coders.
+
+\begin{table}[htbp]
+\centering
+\caption{Operational scoring rubric for technical specificity 
+(D3) and testability (D4). U denotes unresolved applicability, 
+scope, or interpretation following full-text inspection.}
+\label{tab:scoring_rubric}
+
+\footnotesize
+\setstretch{1}
+
+\begin{tabularx}{\textwidth}{@{}L{0.8cm}YY@{}}
+
+\toprule
+
+\textbf{Score} &
+\textbf{Technical specificity (D3)} &
+\textbf{Testability (D4)} \\
+
+\midrule
+
+0 &
+\textbf{Verified absence.} No relevant provision 
+identified following full-text inspection of the 
+governance stack. &
+\textbf{Verified absence.} No relevant evaluation, 
+testing, verification, or audit requirement identified. \\
+
+1 &
+\textbf{General principle.} A broad safety, 
+cybersecurity, or risk-management requirement 
+that does not explicitly identify the failure mechanism. &
+\textbf{Qualitative or documentary requirement.} 
+Self-assessment, documentation, or governance review 
+without a defined testing procedure. \\
+
+2 &
+\textbf{Failure-specific mitigation.} A provision 
+explicitly addressing the failure submode or 
+its underlying mechanism. &
+\textbf{Defined procedure.} A specified test, 
+red-teaming procedure, conformity assessment, 
+or measurable evaluation criterion. \\
+
+3 &
+\textbf{Detailed or quantitative specification.} 
+A detailed engineering requirement or binding 
+quantitative threshold. &
+\textbf{Reproducible verification.} A reproducible 
+test procedure with explicit quantitative 
+pass/fail criteria. \\
+
+U &
+Unresolved applicability or interpretation following 
+full-text inspection. &
+Unresolved applicability or interpretation of 
+the verification requirement. \\
+
+\bottomrule
+
+\end{tabularx}
+\end{table}
+
+Each dimension was scored separately using the highest 
+score supported by an applicable provision within the 
+corresponding governance stack. Scores were therefore 
+not averaged across individual instruments. This procedure 
+allows complementary instruments within a stack to contribute 
+to its overall technical coverage while maintaining the 
+stack--submode pair as the unit of analysis.
+
+A higher score represents more detailed technical or 
+verification content under the specified rubric. It does 
+not indicate greater legal enforceability, observed 
+compliance, regulatory effectiveness, or demonstrated 
+robot safety.
+
+\subsubsection{Coding Decision Rules}
+
+To improve consistency between coders, a common coding 
+manual specified decision rules for situations involving 
+ambiguous provisions, general obligations, overlapping 
+failure mechanisms, and instruments with future applicability.
+
+The coding manual specified the following rules:
+
+\begin{enumerate}
+
+    \item \textbf{Distinction between absence and uncertainty.}
+    A score of 0 was assigned only when full-text 
+    inspection of the bounded governance stack failed 
+    to identify a relevant provision. U was reserved 
+    for genuine uncertainty regarding applicability, 
+    scope, or interpretation. The reason for an 
+    unresolved score was recorded in the coding notes.
+
+    \item \textbf{General risk-management provisions.}
+    Broad safety or risk-management obligations that 
+    did not explicitly identify a failure mechanism 
+    were capped at $\mathrm{D3}=1$. No equivalent 
+    cap was imposed on D4 in the primary scoring 
+    framework. Consequently, a general evaluation 
+    obligation could receive $\mathrm{D4}=2$ even 
+    where the corresponding failure was not 
+    explicitly addressed. The effect of this 
+    scoring asymmetry was examined in a sensitivity 
+    analysis.
+
+    \item \textbf{Failure prevention and consequence mitigation.}
+    Downstream physical safeguards were not automatically 
+    interpreted as preventing upstream reasoning or 
+    perception failures. For example, emergency-stop 
+    requirements were credited to the relevant 
+    mechanical safety failure (FM10) rather than 
+    treated as evidence that a physical-hazard 
+    reasoning failure (FM5) had been prevented.
+
+    \item \textbf{Temporal status.}
+    When the future-applicable EU Machinery Regulation 
+    supported a higher score than the corresponding 
+    provisions applicable at the cutoff date, the 
+    higher score was retained in the primary matrix 
+    and identified as S1. The corresponding operative 
+    score was recorded to support the temporal 
+    sensitivity analysis.
+
+    \item \textbf{Evidence traceability.}
+    The coding manual required every non-zero score to be
+    accompanied by a source identifier, a clause or article
+    reference, and a supporting textual excerpt. The rationale
+    for ambiguous or disputed interpretations was to be recorded
+    in the coding notes.
+
+\end{enumerate}
+
+These rules were designed to ensure that scores reflected 
+identifiable textual evidence rather than general 
+impressions of the relative maturity of a governance 
+framework.
+
+\subsection{Coding, Agreement Assessment, and Adjudication}
+\label{sec:coding}
+
+\subsubsection{Coding Protocol and Calibration}
+
+The coding manual specified a two-stage protocol. Two coders
+were to assess the same frozen corpus using separate workbooks,
+a common reference-robot definition, the 18 operational submode
+definitions, and the D3 and D4 scoring rubric. The authors
+report that one coder was a member of the author team and
+the other was external to it.
+
+The first stage involved 10 calibration pairs, consisting of the
+five L1 submodes in the EU and US stacks. After initially assessing
+these pairs, the coders were to discuss their interpretation of
+the scoring rules, particularly the distinctions between verified
+absence and uncertainty, and between general and failure-specific
+provisions. The remaining 62 pairs constituted the post-calibration
+coding stage, for which the protocol prohibited exchange of
+ratings, citations, or interpretive notes until workbook finalization. The protocol was not preregistered, and the coders were
+not blinded to the research hypotheses. The guide also included
+two illustrative scored anchor examples outside the calibration
+set (EU FM10 and China FM8a); their potential influence should be
+assessed in a supplementary agreement analysis excluding those
+rows.
+
+\noindent\textbf{Data provenance check (resolve before submission):}
+The authors report that the two coders independently generated and
+reviewed their assessments using the guide. However, the available
+coding workbooks retain an explicit practice/simulation designation,
+and their rating and note fields match the earlier practice records.
+The original independently returned workbooks have not yet been
+reconciled with these archived files. The numerical comparisons
+derived from the supplied records are therefore reproducibility
+checks of the available scoring data, not independently verified
+estimates of human inter-coder reliability. The coding records and
+their provenance must be reconciled before the agreement statistics
+are presented as independent human observations.
+
+\subsubsection{Agreement Measures}
+
+Agreement is summarized using exact percentage agreement,
+unweighted Cohen's $\kappa$, quadratic-weighted Cohen's
+$\kappa_w$ \citep{Cohen1968Weighted}, and ordinal
+Krippendorff's $\alpha$ \citep{Krippendorff2011Alpha}.
+Exact agreement includes agreement on the unresolved category U
+(i.e., U/U counts as a match). In contrast, chance-corrected
+coefficients are computed using only records with numeric
+ratings from both coding passes. The number of eligible numeric
+pairs is reported alongside each coefficient.
+
+Unweighted Cohen's $\kappa$ adjusts observed agreement for agreement
+expected by chance:
+\begin{equation}
+    \kappa =
+    \frac{p_{\mathrm{o}}-p_{\mathrm{e}}}
+         {1-p_{\mathrm{e}}},
+    \label{eq:cohen_kappa}
+\end{equation}
+where $p_{\mathrm{o}}$ and $p_{\mathrm{e}}$ denote observed
+and chance-expected agreement, respectively.
+
+Quadratic-weighted Cohen's $\kappa_w$ reflects the magnitude of
+disagreement between ordinal ratings:
+\begin{equation}
+    \kappa_w =
+    1-\frac{
+        \sum_{i=0}^{3}\sum_{j=0}^{3} w_{ij}O_{ij}
+    }{
+        \sum_{i=0}^{3}\sum_{j=0}^{3} w_{ij}E_{ij}
+    },
+    \label{eq:weighted_kappa}
+\end{equation}
+where $O_{ij}$ and $E_{ij}$ are the observed and expected
+proportions of paired numeric ratings, with disagreement weights
+\begin{equation}
+    w_{ij}=\frac{(i-j)^2}{9}.
+    \label{eq:kappa_weights}
+\end{equation}
+
+Ordinal Krippendorff's
+$\alpha$ is expressed as
+\begin{equation}
+    \alpha = 1-\frac{D_{\mathrm{o}}}{D_{\mathrm{e}}},
+    \label{eq:krippendorff_alpha}
+\end{equation}
+where $D_{\mathrm{o}}$ and $D_{\mathrm{e}}$ represent observed
+and expected ordinal disagreement, respectively.
+
+Agreement is calculated separately for D3 and D4 and for the
+pooled dimension-level records. The post-calibration set of 62
+pairs is the primary agreement set; results for all 72 pairs
+are supplementary because the calibration rows were discussed.
+
+In the archived analysis notebook, 95\% percentile bootstrap
+intervals for $\kappa_w$ and $\alpha$ are calculated with
+5,000 resamples and a random seed of 42. For each dimension
+and for the pooled analysis, the eligible paired numeric
+ratings are resampled with replacement, preserving the two
+ratings within each pair. The pooled bootstrap resamples
+dimension-level rating pairs rather than entire stack--submode
+rows. This implementation does not preserve cross-dimension
+dependence in the pooled interval. A row-level bootstrap
+retaining both dimensions is recommended for the final
+verified analysis; the description and intervals must be
+updated together if that procedure is adopted.
+
+\subsubsection{Adjudication}
+
+The adjudication protocol requires the reviewers to revisit
+each row containing a disagreement or unresolved rating
+against the primary texts and the recorded evidence. Where
+consensus can be reached, the final score is recorded separately
+from the initial ratings; otherwise, U is retained.
+
+The supplied adjudication worksheet records 17 flagged rows,
+and the corresponding consensus matrix is retained separately
+from the two pre-adjudication scoring passes. The archived
+comparison and partial-identification procedures can be
+reproduced from these files, but the provenance qualification
+above also applies to the consensus matrix. The matrix should
+not be described as verified human consensus until the
+underlying coding and adjudication records are reconciled.
+
+\subsection{Quantitative Analysis}
+\label{sec:analysis}
+
+\subsubsection{Parent-Mode Weighting}
+
+The primary analysis assigns equal weight to 
+each parent failure mode rather than to each 
+individual submode. This prevents failure modes 
+with a greater number of subdivisions from 
+exerting disproportionate influence on the 
+aggregate results.
+
+Let $x_{s,p,j}^{(d)}$ denote the final-matrix 
+score for governance stack $s$, parent failure 
+mode $p$, submode $j$, and scoring dimension 
+$d \in \{\mathrm{D3},\mathrm{D4}\}$.
+
+If parent failure mode $p$ contains $m_p$ 
+submodes, its mean score within governance 
+stack $s$ is defined as
+
+\begin{equation}
+    \bar{x}_{s,p}^{(d)}
+    =
+    \frac{1}{m_p}
+    \sum_{j=1}^{m_p}
+    x_{s,p,j}^{(d)}.
+    \label{eq:parent_mean}
+\end{equation}
+
+For a layer group $G$, containing $|G|$ parent
+failure modes, the corresponding stack-level mean is
+
+\begin{equation}
+    \mu_{s,G}^{(d)}
+    =
+    \frac{1}{|G|}
+    \sum_{p\in G}
+    \bar{x}_{s,p}^{(d)}.
+    \label{eq:group_mean}
+\end{equation}
+
+Both the outer-layer group and the middle-layer 
+group contain six parent modes. For an analysis 
+including $S$ governance stacks, the pooled 
+group mean is calculated as
+
+\begin{equation}
+    \mu_G^{(d)}
+    =
+    \frac{1}{S}
+    \sum_{s=1}^{S}
+    \mu_{s,G}^{(d)}.
+    \label{eq:pooled_mean}
+\end{equation}
+
+This formulation assigns equal weight to the 
+included governance stacks and equal weight 
+to parent failure modes within each group, 
+while distributing each parent-mode weight 
+equally among its submodes.
+
+The same weighting principle applies to analyses of individual
+layers. Direct equal weighting of submodes is an alternative
+specified in the sensitivity-analysis plan.
+
+\subsubsection{Partial Identification of Unresolved Scores}
+
+Unresolved records were not assigned arbitrary 
+numeric values or removed from the primary 
+analysis. Instead, a partial-identification 
+approach was used to characterize the range 
+of aggregate results compatible with the 
+unresolved scores \citep{Manski1990Bounds}.
+
+For each unresolved record, its admissible 
+score was allowed to vary across the complete 
+ordinal scale:
+
+\begin{equation}
+    x_{s,p,j}^{(d)}
+    \in \{0,1,2,3\}
+    \quad \text{if the record is unresolved.}
+    \label{eq:unresolved}
+\end{equation}
+
+Lower and upper bounds on each aggregate mean are obtained by
+assigning unresolved scores their minimum and maximum admissible
+values, respectively, and retaining the same weights. These are
+extrema, not imputed point estimates. The intervals condition on
+the fixed scores and assume no additional constraints coupling
+the admissible values of unresolved cells.
+
+Let $\mu_{\mathrm{o}}^{(d)}$ and 
+$\mu_{\mathrm{m}}^{(d)}$ represent the 
+outer-layer and middle-layer means for 
+dimension $d$. The governance coverage 
+contrast is defined as
+
+\begin{equation}
+    \Delta^{(d)}
+    =
+    \mu_{\mathrm{o}}^{(d)}
+    -
+    \mu_{\mathrm{m}}^{(d)}.
+    \label{eq:gap}
+\end{equation}
+
+The partial-identification interval for 
+the contrast is
+
+\begin{equation}
+    \Delta^{(d)}
+    \in
+    \left[
+        \mu_{\mathrm{o}}^{(d),\mathrm{low}}
+        -
+        \mu_{\mathrm{m}}^{(d),\mathrm{high}},
+        \quad
+        \mu_{\mathrm{o}}^{(d),\mathrm{high}}
+        -
+        \mu_{\mathrm{m}}^{(d),\mathrm{low}}
+    \right].
+    \label{eq:bounds}
+\end{equation}
+
+A positive contrast indicates greater
+scored governance coverage in the outer layers, 
+whereas a negative contrast indicates 
+greater coverage in the middle layers.
+
+The direction of the contrast is classified 
+as determined when its identification 
+interval excludes zero:
+
+\begin{equation}
+    \begin{cases}
+        \Delta_{\mathrm{low}}^{(d)}>0,
+        & \text{outer-layer advantage},\\[3pt]
+        \Delta_{\mathrm{high}}^{(d)}<0,
+        & \text{middle-layer advantage},\\[3pt]
+        \Delta_{\mathrm{low}}^{(d)}
+        \leq 0 \leq
+        \Delta_{\mathrm{high}}^{(d)},
+        & \text{direction undetermined}.
+    \end{cases}
+    \label{eq:gap_direction}
+\end{equation}
+
+These identification intervals characterize 
+uncertainty arising from unresolved coding 
+decisions. They are not statistical confidence 
+intervals and do not quantify sampling 
+variability. The governance corpus is a 
+purposively selected set of instruments, 
+rather than a probability sample of a 
+larger regulatory population.
+
+\subsubsection{Threshold-Based Analysis}
+
+Averaging ordinal scores provides a convenient 
+summary of governance coverage but implicitly 
+treats successive scoring categories as equally 
+spaced. To examine whether the findings depend 
+on this interpretation, the analysis also 
+compares weighted proportions of records 
+meeting fixed scoring thresholds.
+
+For a threshold $t\in\{1,2,3\}$, the 
+corresponding indicator is defined as
+
+\begin{equation}
+    I_{s,p,j}^{(d)}(t)
+    =
+    \mathbf{1}
+    \left(
+        x_{s,p,j}^{(d)}\geq t
+    \right),
+    \label{eq:threshold_indicator}
+\end{equation}
+
+where $\mathbf{1}(\cdot)$ is the indicator 
+function.
+
+These indicators were aggregated using 
+the same parent-mode and governance-stack 
+weights as the primary analysis. Unresolved 
+records were allowed to contribute either 
+zero or one to the threshold indicator, 
+depending on the admissible score.
+
+The threshold-based analysis distinguishes 
+between the presence of any relevant coverage 
+(score $\geq 1$), failure-specific provisions 
+or defined test procedures (score $\geq 2$), 
+and detailed technical requirements or 
+reproducible verification procedures 
+(score $=3$).
+
+This comparison provides an alternative 
+assessment that does not depend on assuming 
+equal numerical spacing between adjacent 
+ordinal categories.
+
+\subsubsection{Evaluation of the Research Hypotheses}
+
+Hypothesis H1 is evaluated primarily through 
+the outer-minus-middle contrast for technical 
+specificity (D3). A positive identification 
+interval provides support for the hypothesis 
+within the assessed governance corpus.
+
+Hypothesis H2 is examined by identifying 
+the number and proportion of resolved D4 
+records attaining the maximum score of 3, 
+which represents a reproducible verification
+procedure with explicit quantitative pass/fail criteria. Unresolved
+D4 records are reported separately, so an absence among resolved
+records is not interpreted as an absence across every possible
+resolution of the corpus.
+
+The analysis also evaluates whether the 
+distribution of technical specificity and 
+testability varies across individual execution 
+layers and governance stacks. These comparisons 
+allow the aggregate findings to be distinguished 
+from patterns associated with the scope of 
+particular instruments or institutional settings.
+
+The objective is descriptive and comparative 
+rather than inferential with respect to an 
+unobserved population of governance documents.
+
+\subsection{Sensitivity Analyses}
+\label{sec:sensitivity_methods}
+
+Sensitivity analyses examine how the bounds depend on the
+treatment of disagreement, weighting, corpus composition,
+and alternative scoring interpretations.
+
+The archived analysis notebook implements three scoring
+configurations: (i) strict pre-adjudication bounds, under
+which any row-level dimension disagreement or U rating is
+allowed to take a value from 0 to 3; (ii) coder-range bounds,
+under which disagreements between two numeric ratings are
+bounded by their minimum and maximum, while cases involving
+U retain the full 0--3 range; and (iii) the final matrix,
+under which only remaining U cells are assigned the full
+range. The three configurations are evaluated separately
+for D3 and D4, using ordinal scores and the three
+threshold indicators. Each comparison includes all four
+stacks and four leave-one-stack-out variants.
+
+The following robustness checks were also recomputed from
+the supplied scoring records and archived with the replay scripts:
+\begin{enumerate}
+    \item Equal weighting of submodes rather than parents.
+    \item Pairwise comparisons between individual execution layers.
+    \item Temporal applicability checks using the operative rather
+    than future-applicable versions of the relevant EU provisions.
+    \item The minimum number of one-step score changes required to
+    eliminate a determined contrast, respecting the scoring
+    range and the selected weighting scheme.
+\end{enumerate}
+
+Six further checks were specified after the original
+scoring stage and are therefore designated \emph{post hoc}:
+\begin{enumerate}
+    \item Within-stack comparison of the four execution layers.
+    \item A repeat of the primary comparison using only the EU
+    and US stacks.
+    \item A corrected temporal-applicability check, changing only
+    four dimension-level scores across the three EU rows
+    documented as elevated by future-applicable machinery
+    provisions, using the operative values recorded in the
+    evidence log and retaining the other scores.
+    \item An alternative coding scenario increasing the D3
+    scores for EU FM8a, FM8b, and FM9 from 1 to 2. This is a
+    sensitivity scenario, not an assertion that these scores
+    are the legally correct interpretation.
+    \item Bounds for the possible inclusion of China's uncoded
+    anthropomorphic AI interaction measures, allowing the
+    China FM12a--FM12c scores to vary from their existing
+    numeric values to 3. This scenario does not assign scores
+    to the omitted instrument itself.
+    \item Failure-specific testability, capping D4 at 1 where
+    the corresponding D3 score is at most 1. This tests a
+    stricter scoring convention; it does not establish that
+    the highest D3 and D4 values originate from the same
+    provision. Any unresolved D3 or D4 value must be propagated
+    through the cap over its admissible range rather than
+    imputed.
+\end{enumerate}
+
+These checks are defined as alternative representations of
+the scoring data, not changes to the primary matrix.
+The additional scenario outputs and their computational replay
+are archived with the revised replication materials. Temporal-applicability
+checks retain relevant non-binding instruments unless the
+analysis explicitly restricts the corpus to binding law;
+temporal status and legal enforceability are distinct.
+
+\subsection{Translation of Governance Gaps into 
+Proposed Verification Tests}
+\label{sec:test_development}
+
+To connect the governance assessment with 
+practical robotic safety assurance, the 
+identified middle-layer failure mechanisms 
+were translated into proposed verification 
+tests.
+
+One test was developed for each middle-layer 
+submode: language-to-action refusal degradation 
+(FM4), physical-hazard reasoning failure (FM5), 
+digital or visual prompt injection (FM6), 
+action-policy hijacking (FM7), action-chunking 
+monitoring gaps (FM8a), trajectory drift 
+(FM8b), and human-proximity errors (FM9).
+
+Each proposed test specifies the failure 
+mechanism, evaluation procedure, relevant 
+performance or safety metric, acceptance 
+logic, and actor responsible for providing 
+the corresponding evidence.
+
+The proposed tests are intended as an 
+engineering-oriented interpretation of the 
+governance findings. Numerical acceptance 
+thresholds remain dependent on the risk 
+assessment and operating conditions of the 
+specific robotic application.
+
+An illustrative eldercare scenario is 
+subsequently used to demonstrate the 
+relationship between action-chunk duration, 
+monitoring latency, and minimum separation 
+distance.
+
+The proposed tests and illustrative scenario 
+were not experimentally validated on physical 
+robots in the present study. They are therefore 
+presented as candidate verification procedures 
+rather than established safety certification 
+methods.

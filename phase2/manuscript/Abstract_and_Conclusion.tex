@@ -1,0 +1,96 @@
+% Working draft, conditional on reconciliation of data provenance.
+\title{From Language to Motion: Governance Gaps in Vision--Language--Action Robot Safety}
+
+\begin{abstract}
+\section{}
+Vision--language--action (VLA) models enable robots to translate
+natural-language instructions and visual observations into physical
+actions. However, it remains unclear whether existing governance
+frameworks adequately address safety failures arising between
+instruction interpretation and physical execution. This study
+examines four publicly accessible governance stacks covering
+the European Union, the United States, China, and frontier-laboratory
+policies, comprising eight coded entries. The assessment considers
+18 VLA failure submodes across four execution layers: foundation
+model (L1), instruction interpretation (L2), action planning and
+control (L3), and physical system and human interaction (L4).
+Technical specificity and testability are assessed on 0--3 ordinal
+scales for a reference service robot using a structured dual-coding
+protocol. Agreement across the 62 post-calibration rows yielded
+quadratic-weighted $\kappa$ values of 0.827 and 0.928 for specificity
+and testability, respectively, although the provenance of the archived
+ratings as independent human assessments remains to be verified.
+Unresolved scores were bounded rather than imputed. The outer
+execution layers (L1 and L4) exhibited higher technical specificity
+than the middle layers (L2 and L3), with a bounded difference of
+$[+0.257,+0.424]$. This difference remained positive under alternative
+weighting, leave-one-stack-out analysis, temporal-applicability
+scoring, and alternative interpretations of European machinery
+requirements, but was not determined under strict pre-adjudication
+uncertainty bounds. The location of the governance gap also varied
+across stacks. L3 was the lowest or joint-lowest scoring layer in
+China and frontier-laboratory policies, whereas it scored above
+L1 and L2 in the European Union, the only stack examined that
+incorporates machinery law. None of the 71 resolved testability
+records specified a reproducible procedure with explicit quantitative
+pass/fail criteria. The direction of the testability contrast
+depended on the scoring convention, precluding a robust conclusion
+about differences between execution layers. To connect these
+governance gaps with practical robotic safety assurance, we
+propose seven middle-layer verification tests with application-specific
+acceptance logic and designated evidence responsibilities.
+An illustrative eldercare robotics scenario further demonstrates
+how action-chunk monitoring latency influences protective separation
+under a simplified analytical model. The proposed framework
+provides a basis for developing failure-specific and verifiable
+governance requirements for VLA robots, subject to further
+experimental validation.
+
+\tiny
+\keyFont{\section{Keywords:} vision--language--action models,
+robot safety, AI governance, embodied artificial intelligence,
+service robots, human--robot interaction, machinery regulation,
+safety assurance}
+\end{abstract}
+
+% Insert this section after the Discussion.
+\section{Conclusion}
+
+This study developed a failure-mode-based framework for assessing
+the technical specificity and testability of publicly accessible
+governance instruments relevant to vision--language--action (VLA)
+robots. Across the four governance stacks examined, the recorded
+scores indicate that the outer execution layers receive more
+specific coverage than the intermediate layers, with a bounded
+difference of $[+0.257,+0.424]$. However, the location of the
+weakest layer varies across jurisdictions, and the direction
+of the testability contrast depends on the scoring convention.
+None of the 71 resolved testability records specified a
+reproducible verification procedure with explicit quantitative
+pass/fail criteria.
+
+These findings highlight the importance of connecting AI
+governance with robotic safety assurance at the point where
+language interpretation becomes physical action. Regulators
+could strengthen this connection by explicitly addressing
+learned-control failure mechanisms, including through forthcoming
+AI-related machinery requirements. Standards bodies could
+develop accessible verification protocols for refusal transfer,
+multimodal prompt injection, action-chunk monitoring, trajectory
+drift, and human-proximity errors. Model developers and system
+integrators could further support these efforts by exchanging
+the behavioral, timing, and operational evidence required to
+evaluate the integrated robotic system.
+
+The seven proposed verification tests and the illustrative
+eldercare scenario provide a starting point for translating
+governance requirements into measurable engineering procedures.
+Nevertheless, the findings remain conditional on the selected
+corpus, scoring assumptions, and verification of coding-data
+provenance. Future research should extend the assessment to
+applicable technical standards and experimentally validate the
+proposed tests across different VLA architectures and robotic
+operating environments. Ultimately, effective governance of
+VLA robots requires not only general safety obligations but
+also verifiable safeguards that connect language-level decisions
+to physical behavior.

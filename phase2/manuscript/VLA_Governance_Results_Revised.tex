@@ -1,0 +1,440 @@
+% Results working draft: the values below are reproducible from the
+% supplied scoring data. Resolve the provenance issue in Section~\ref{sec:coding}
+% before describing them as independent human coding results.
+\section{Results}
+\label{sec:results}
+
+The analyses reported below were reproduced from the supplied
+pre-review coding records and final scoring matrix. They describe the
+scored coverage of the 18 VLA failure submodes within the four selected
+governance stacks, rather than measured robot safety or observed
+regulatory compliance. As noted in Section~\ref{sec:coding}, the
+provenance of the independent human coding records remains to be
+reconciled; the numerical findings and agreement statistics must
+therefore be interpreted conditionally on the available scoring data.
+
+\subsection{Coding Agreement and Resolution of Uncertainty}
+
+Across the 62 post-calibration stack--submode pairs, exact agreement
+between the two recorded scoring passes was 80.6\% for technical
+specificity (D3) and 88.7\% for testability (D4). Agreement was higher
+for D4 than for D3 under all three chance-corrected metrics
+(Table~\ref{tab:irr}). The corresponding quadratic-weighted
+Cohen's $\kappa_w$ values were 0.827 and 0.928, respectively.
+Agreement across all 72 pairs is reported for completeness; the
+post-calibration figures are the more relevant comparison because
+the 10 calibration rows were used to establish a common interpretation
+of the rubric.
+
+All 19 dimension-level disagreements occurred in the post-calibration
+set (12 for D3 and seven for D4). Numeric disagreements differed by
+one scoring category; the remaining disagreement involved one U
+rating. Sixteen rows contained a disagreement, and one additional
+row contained U ratings from both passes. Thus, the review worksheet
+identified 17 rows requiring attention.
+
+The final matrix assigns numeric scores to 141 of 144 dimension-level
+records (97.9\%). The three remaining U records comprise EU FM12c
+(biometric-data retention) on D3 and China FM4 (language-to-action
+refusal degradation) on both dimensions. The recorded rationale for
+EU FM12c concerns uncertainty about whether the reference robot
+performs biometric processing within the scope of the relevant
+AI Act provisions. For China FM4, the uncertainty concerns whether
+duties to stop generating unlawful content extend to the refusal of
+a physical action. These records remain unresolved in the primary
+analysis rather than being assigned zero or excluded.
+
+\begin{table}[htbp]
+\centering
+\caption{Pre-review agreement in the supplied scoring records.
+$N$ is the number of paired numeric ratings included in the
+chance-corrected coefficients, relative to the total number of
+dimension-level records. Exact agreement includes matching U
+ratings. Brackets give 95\% percentile bootstrap intervals from
+5,000 resamples of eligible paired numeric ratings, as implemented
+in the archived notebook. These statistics are conditional on the
+data-provenance qualification in Section~\ref{sec:coding}.}
+\label{tab:irr}
+\footnotesize\setstretch{1}
+\begin{tabularx}{\textwidth}{@{}L{2.1cm}L{1.25cm}cc cYY@{}}
+\toprule
+\textbf{Rows} & \textbf{Dim.} & \textbf{$N$/total} &
+\textbf{Exact (\%)} & \textbf{$\kappa$} &
+\textbf{$\kappa_w$ [95\% CI]} & \textbf{$\alpha$ [95\% CI]}\\
+\midrule
+Post-calibration & D3 & 60/62 & 80.6 & 0.704 &
+0.827 [0.700, 0.918] & 0.818 [0.687, 0.914]\\
+ & D4 & 61/62 & 88.7 & 0.821 &
+0.928 [0.867, 0.973] & 0.929 [0.864, 0.976]\\
+ & Pooled & 121/124 & 84.7 & 0.778 &
+0.888 [0.829, 0.935] & 0.887 [0.828, 0.936]\\
+\midrule
+All & D3 & 70/72 & 83.3 & 0.744 &
+0.846 [0.729, 0.927] & 0.836 [0.713, 0.920]\\
+ & D4 & 71/72 & 90.3 & 0.842 &
+0.939 [0.888, 0.977] & 0.938 [0.881, 0.978]\\
+ & Pooled & 141/144 & 86.8 & 0.810 &
+0.904 [0.855, 0.944] & 0.901 [0.849, 0.943]\\
+\bottomrule
+\end{tabularx}
+\end{table}
+
+\subsection{Governance Coverage Across Failure Modes}
+
+The recorded final matrix (Figure~\ref{fig:matrix}) shows that much
+of the technical coverage is concentrated at the level of general
+principles. Of the 72 D3 records, 40 (55.6\%) received a score of 1,
+16 (22.2\%) received 0, and 13 (18.1\%) received 2. A single
+record (1.4\%) received a score of 3, and two (2.8\%) remained
+unresolved. The score of 0 denotes absence within the bounded
+corpus under the scoring rubric, not a finding that the failure
+mechanism is unregulated elsewhere.
+
+The only D3 score of 3 was EU FM11b (forensic-log integrity failure),
+associated in the coding records with detailed logging provisions in
+the future-applicable Machinery Regulation. Three EU rows -- FM7,
+FM11a, and FM11b -- were identified as benefiting from these
+future-applicable provisions. The temporal comparison in
+Section~\ref{sec:sens} examines the influence of these entries
+separately from the primary matrix.
+
+For D4, 32 records (44.4\%) received a score of 2, representing
+a defined procedure or measurable evaluation requirement under
+the rubric. Thirteen (18.1\%) received a score of 1, 26 (36.1\%)
+received a score of 0, and one (1.4\%) remained unresolved.
+None of the 71 numerically resolved D4 records received a score
+of 3, the category requiring a reproducible procedure with
+explicit quantitative pass/fail criteria. This pattern is
+consistent with H2 within the assessed scoring matrix; it does
+not establish that corresponding procedures are absent from
+licensed standards, uncoded texts, or actual engineering practice.
+
+A further feature of the matrix is the difference between general
+evaluation duties and failure-specific mitigation. Of the 32 D4
+records assigned a score of 2, 21 (65.6\%) had a D3 score of 1.
+For these pairs, a general evaluation duty was credited without a
+corresponding failure-specific mitigation provision. Examples
+recorded in the scoring evidence include general AI model
+evaluation and NIST measurement practices. The implications of
+this scoring distinction are examined through an alternative D4
+rule in Section~\ref{sec:sens}.
+
+\begin{figure}[htbp]
+    \centering
+    \includegraphics[width=\textwidth]{Figure1_VLA_Governance_Matrix.pdf}
+    \caption{Final recorded governance scores for 18 VLA failure
+    submodes across four publicly inspectable governance stacks.
+    \textbf{(A)} Technical specificity (D3).
+    \textbf{(B)} Testability (D4).
+    Asterisks mark the 17 flagged rows in the review worksheet,
+    and daggers indicate dimension-level scores elevated relative
+    to the recorded operative provisions by the future-applicable
+    EU Machinery Regulation. U denotes an unresolved score.
+    Layer separators identify L1--L4; Labs denotes frontier-laboratory
+    policies.}
+    \label{fig:matrix}
+\end{figure}
+
+\subsection{Technical Specificity and Testability Across Outer and Middle Layers}
+
+Under the primary parent-mode weighting scheme, outer-layer
+technical specificity was bounded by $[1.132,1.174]$, compared
+with $[0.750,0.875]$ for the middle layers. The resulting
+outer-minus-middle contrast was $[+0.257,+0.424]$ on the
+0--3 scoring scale (Table~\ref{tab:bounds}). Because the interval
+excludes zero, the outer-layer advantage is directionally determined
+conditional on the fixed scores in the final matrix.
+
+The threshold-based analysis supports the same interpretation.
+For failure-specific or more detailed provisions ($\mathrm{D3}\geq2$),
+the weighted outer-layer coverage was $[29.2\%,30.6\%]$, compared
+with $[8.3\%,12.5\%]$ in the middle layers. The resulting
+difference of $[+16.7,+22.2]$ percentage points indicates that
+the positive ordinal contrast is not confined to the assumption
+of equally spaced scoring categories. However, the contrast at
+the highest specificity score alone was not determined.
+The D3 outer-layer advantage was retained under each leave-one-stack-out
+comparison. These patterns are consistent with H1 for the aggregate
+scoring matrix.
+
+Testability showed a less consistent pattern. The ordinal contrast
+was $[-0.069,+0.056]$, spanning zero. At the threshold
+$\mathrm{D4}\geq1$, the weighted contrast favored the outer
+layers by $[+0.021,+0.063]$, whereas at $\mathrm{D4}\geq2$ it
+favored the middle layers by $[-0.049,-0.007]$. Omitting China
+also produced a negative ordinal D4 contrast of $-0.093$.
+These results do not establish equal testability between the
+layer groups. Rather, the direction depends on the threshold,
+the included stacks, and the treatment of general evaluation
+duties.
+
+\begin{table}[htbp]
+\centering
+\caption{Primary parent-weighted governance coverage by layer group,
+with uncertainty bounds from unresolved records. Threshold values
+are weighted proportions; mean scores are on the 0--3 scale.
+Bold contrasts exclude zero. Displayed bounds are rounded after
+calculation.}
+\label{tab:bounds}
+\footnotesize\setstretch{1}
+\begin{tabularx}{\textwidth}{@{}L{0.85cm}Yccc@{}}
+\toprule
+\textbf{Dim.} & \textbf{Measure} & \textbf{Outer} &
+\textbf{Middle} & \textbf{Outer $-$ middle}\\
+\midrule
+D3 & Mean, all stacks & [1.132, 1.174] & [0.750, 0.875] &
+\textbf{[+0.257, +0.424]}\\
+ & Score $\geq1$ & [0.819, 0.833] & [0.667, 0.708] &
+\textbf{[+0.111, +0.167]}\\
+ & Score $\geq2$ & [0.292, 0.306] & [0.083, 0.125] &
+\textbf{[+0.167, +0.222]}\\
+ & Score $=3$ & [0.021, 0.035] & [0.000, 0.042] &
+[$-$0.021, +0.035]\\
+ & Mean, omitting EU & 1.037 & [0.611, 0.778] &
+\textbf{[+0.259, +0.426]}\\
+ & Mean, omitting US & [1.037, 1.093] & [0.611, 0.778] &
+\textbf{[+0.259, +0.481]}\\
+ & Mean, omitting China & [1.194, 1.250] & 0.944 &
+\textbf{[+0.250, +0.306]}\\
+ & Mean, omitting laboratories & [1.259, 1.315] &
+[0.833, 1.000] & \textbf{[+0.259, +0.481]}\\
+\midrule
+D4 & Mean, all stacks & 1.181 & [1.125, 1.250] &
+[$-$0.069, +0.056]\\
+ & Score $\geq1$ & 0.688 & [0.625, 0.667] &
+\textbf{[+0.021, +0.063]}\\
+ & Score $\geq2$ & 0.493 & [0.500, 0.542] &
+\textbf{[$-$0.049, $-$0.007]}\\
+ & Score $=3$ & 0.000 & [0.000, 0.042] &
+[$-$0.042, 0.000]\\
+ & Mean, omitting China & 1.407 & 1.500 &
+\textbf{$-$0.093}\\
+\bottomrule
+\end{tabularx}
+\end{table}
+
+\subsection{Jurisdiction-Specific Patterns in Governance Coverage}
+\label{sec:jurisdiction}
+
+The pooled D3 comparison across the four execution layers identifies
+L3 (action planning and control) as the lowest-scoring layer,
+with a mean of 0.667. The corresponding means were 1.250 for L1,
+$[0.833,1.083]$ for L2, and $[1.014,1.097]$ for L4
+(Table~\ref{tab:layer_specificity}). Comparison at this level
+reveals important differences that are obscured by the pooled
+outer--middle contrast.
+
+\begin{table}[htbp]
+\centering
+\caption{Parent-weighted technical specificity (D3) by execution
+layer and governance stack. Brackets denote the admissible range
+arising from unresolved records; single values denote determined
+scores in the supplied matrix.}
+\label{tab:layer_specificity}
+\footnotesize\setstretch{1}
+\begin{tabularx}{\textwidth}{@{}Ycccc@{}}
+\toprule
+\textbf{Stack} & \textbf{L1} & \textbf{L2} & \textbf{L3} &
+\textbf{L4}\\
+\midrule
+EU & 1.000 & 1.000 & 1.333 & [1.833, 2.167]\\
+US & 1.833 & 1.333 & 1.000 & 1.000\\
+China & 1.000 & [0.333, 1.333] & 0.000 & 0.889\\
+Frontier laboratories & 1.167 & 0.667 & 0.333 & 0.333\\
+\midrule
+EU and US & 1.417 & 1.167 & 1.167 & [1.417, 1.583]\\
+All four stacks & 1.250 & [0.833, 1.083] & 0.667 &
+[1.014, 1.097]\\
+\bottomrule
+\end{tabularx}
+\end{table}
+
+In the EU stack, L3 scored 1.333, above both the foundation-model
+and instruction-interpretation layers (1.000 each). In the US stack,
+L3 and L4 had the same mean of 1.000, below both L1 and L2.
+In China, L3 was the lowest-scoring layer (0.000), whereas
+in the laboratory policies L3 and L4 shared the lowest mean
+(0.333). The interpretation of these results must account for
+the different scopes of the selected instruments, particularly
+the limited coverage of robot-specific control failures in texts
+primarily concerned with generative AI services or frontier-model
+policies.
+
+Despite this variation in the lowest-scoring layer, the primary
+outer-minus-middle D3 contrast was positive within every stack:
+EU $[+0.250,+0.417]$, US $+0.250$, China $[+0.278,+0.778]$,
+and frontier laboratories $+0.250$ (Figure~\ref{fig:bounds}B).
+The EU and US subset retained an outer-layer advantage of
+$[+0.250,+0.333]$, even though its L2 and L3 means were identical
+(1.167). Thus, in the primary scoring matrix the pooled
+outer-layer advantage does not imply that L3 is uniformly the
+least specific layer across jurisdictions. The location of the
+deficit varies with the scope and content of the corresponding
+governance stack.
+
+\begin{figure}[htbp]
+    \centering
+    \includegraphics[width=\textwidth]{Figure2_VLA_Governance_Contrasts.pdf}
+    \caption{Sensitivity and stack-level profiles of governance
+    coverage. \textbf{(A)} Outer-minus-middle contrasts for D3
+    under strict pre-review bounds and the recorded final matrix,
+    and for D4 under the final matrix, across the pooled and
+    leave-one-stack-out configurations. The dotted reference line
+    denotes zero contrast. \textbf{(B)} Parent-weighted outer
+    and middle group means by governance stack for both dimensions.
+    Points represent determined values; vertical intervals show
+    lower and upper admissible means rather than confidence
+    intervals or imputed point values. Labs denotes frontier-laboratory
+    policies.}
+    \label{fig:bounds}
+\end{figure}
+
+\subsection{Sensitivity and Robustness Analyses}
+\label{sec:sens}
+
+The additional analyses were recomputed using the recorded
+scoring matrix, pre-review ratings, and documented scenarios.
+Table~\ref{tab:sens} distinguishes sensitivity to disputed
+scores from sensitivity to weighting, stack composition,
+temporal assumptions, and the scoring of failure-specific
+testability.
+
+\paragraph{Pre-review uncertainty and alternative weighting.}
+The ordinal D3 gap remained positive when disputed numeric
+scores were bounded by the range of the two scoring passes
+($[+0.215,+0.625]$). In contrast, the strict pre-review
+0--3 bounds included zero ($[-0.021,+0.875]$). These intervals
+are directly reproduced from the archived analysis, rather
+than estimated from Figure~\ref{fig:bounds}. Equal weighting
+of submodes, instead of equal weighting of parent failure
+modes, retained a positive D3 contrast ($[+0.292,+0.468]$).
+The corresponding D4 contrast under equal submode weighting
+was negative ($[-0.110,-0.003]$). The D3 conclusion is thus
+robust to the alternative weighting scheme but depends on
+restricting uncertainty in the disputed scores beyond the
+strict pre-review range.
+
+\paragraph{Temporal applicability.}
+Replacing the future-applicable values by the operative
+scores recorded in the coding notes changed four
+dimension-level scores across three EU rows. For D3, FM7,
+FM11a, and FM11b were reassigned to 1, and for D4, FM11b
+was reassigned from 2 to 1. The resulting D3 interval
+was $[+0.236,+0.403]$ and the D4 interval was
+$[-0.090,+0.035]$. Under this scenario the sole D3 score
+of 3 disappeared. The positive D3 contrast therefore
+persisted after removing the score increases attributed
+to future-applicable EU provisions. This check retains
+the other stacks, including voluntary guidance and laboratory
+policies, and is not a restriction to binding legislation alone.
+
+\paragraph{Alternative interpretation of EU machinery provisions.}
+When the D3 values for EU FM8a, FM8b, and FM9 were increased
+from 1 to 2, as specified in the alternative coding scenario,
+the pooled D3 gap narrowed to $[+0.174,+0.340]$ but remained
+positive. Within the EU stack alone, the corresponding
+contrast became $[-0.083,+0.083]$. This scenario demonstrates
+that the aggregate comparison can persist even when stronger
+failure-specific coverage is credited to EU machinery
+provisions; the positive D3 direction within the EU stack
+itself is not robust to that alternative interpretation.
+
+\paragraph{Potential influence of omitted Chinese measures.}
+Allowing the recorded China FM12a--FM12c scores to vary up
+to 3 increased the upper bound of the pooled D3 contrast
+to $+0.479$, while leaving its lower bound at $+0.257$.
+The ordinal D4 contrast expanded to $[-0.069,+0.181]$.
+At the threshold $\mathrm{D4}\geq2$, the previously negative
+contrast became indeterminate ($[-0.049,+0.035]$). This is
+a bounding exercise for possible additional coverage, not an
+empirical coding of the omitted 2026 instrument itself.
+
+\paragraph{Failure-specific testability.}
+Applying the alternative rule that caps D4 at 1 whenever
+D3 is at most 1 changed 21 resolved D4 cells. Under this
+rule, the parent-weighted ordinal D4 contrast became
+positive ($[+0.104,+0.229]$), as did the contrast at
+$\mathrm{D4}\geq2$ ($[+0.125,+0.167]$). Neither rule
+produced a D4 score of 3 among the resolved records.
+The direction of the testability contrast therefore depends
+substantially on how broadly the evaluation duties are
+credited. No robust outer--middle directional conclusion
+about testability is warranted.
+
+\paragraph{Pairwise layer comparisons and score-change robustness.}
+The difference between L1 and L3 was determined for both
+dimensions, with L1 scoring higher on D3 ($+0.583$) and
+D4 ($+0.500$). L4 exceeded L3 on D3 ($[+0.347,+0.431]$)
+but scored lower on D4 ($-0.139$). The D3 contrast between
+L4 and L2 was indeterminate ($[-0.069,+0.264]$).
+Under the primary weighting scheme, and holding unresolved
+cell ranges fixed, at least seven feasible one-category
+score changes in the most influential resolved records
+would be required to eliminate the positive ordinal D3
+contrast; four such changes would suffice at the
+$\mathrm{D3}\geq2$ threshold. One change could eliminate
+the smaller positive $\mathrm{D4}\geq1$ contrast. These
+are sensitivity measures under hypothetical edits, not
+probability estimates or assessments of actual coding error.
+
+\begin{table}[htbp]
+\centering
+\caption{Recomputed sensitivity of the outer-minus-middle ordinal
+contrast, together with selected pairwise layer comparisons.
+Bold intervals and nonzero point contrasts exclude zero.
+A dash denotes a dimension not targeted by the corresponding
+scenario. Post hoc scenarios are marked with a double dagger
+($\ddagger$).}
+\label{tab:sens}
+\footnotesize\setstretch{1}
+\begin{tabularx}{\textwidth}{@{}Ycc@{}}
+\toprule
+\textbf{Analysis} & \textbf{Specificity (D3)} &
+\textbf{Testability (D4)}\\
+\midrule
+Primary final matrix & \textbf{[+0.257, +0.424]} &
+[$-$0.069, +0.056]\\
+Strict pre-review 0--3 bounds & [$-$0.021, +0.875] &
+[$-$0.361, +0.347]\\
+Range between numeric scoring passes & \textbf{[+0.215, +0.625]} &
+[$-$0.153, +0.167]\\
+Equal submode weighting & \textbf{[+0.292, +0.468]} &
+\textbf{[$-$0.110, $-$0.003]}\\
+EU and US only$^{\ddagger}$ & \textbf{[+0.250, +0.333]} &
+\textbf{$-$0.097}\\
+Temporal applicability (three EU rows)$^{\ddagger}$ &
+\textbf{[+0.236, +0.403]} & [$-$0.090, +0.035]\\
+EU FM8a, FM8b, FM9 D3 raised to 2$^{\ddagger}$ &
+\textbf{[+0.174, +0.340]} & ---\\
+China FM12a--FM12c open up to 3$^{\ddagger}$ &
+\textbf{[+0.257, +0.479]} & [$-$0.069, +0.181]\\
+Failure-specific testability$^{\ddagger}$ & --- &
+\textbf{[+0.104, +0.229]}\\
+\midrule
+L1 $-$ L3 & \textbf{+0.583} & \textbf{+0.500}\\
+L4 $-$ L3 & \textbf{[+0.347, +0.431]} & \textbf{$-$0.139}\\
+L4 $-$ L2 & [$-$0.069, +0.264] &
+\textbf{[$-$0.639, $-$0.389]}\\
+\bottomrule
+\end{tabularx}
+\end{table}
+
+\subsection{Summary of the Governance Patterns}
+
+Taken together, the reproduced scores identify three distinct
+patterns. First, an outer-layer advantage in technical specificity
+is present in the final matrix and persists under alternative
+weighting, stack composition, and the tested coding scenarios
+at the aggregate level, although it is not established under
+the strict pre-review bounds. Second, the least specific
+execution layer varies across governance stacks, and the
+positive pooled contrast should not be interpreted as a
+universal L3 deficit. Third, the absence of a score of 3
+among resolved D4 records is consistent across the two
+testability rules, but the relative coverage of the outer
+and middle layers is sensitive to the scoring convention.
+
+These descriptive patterns motivate the candidate middle-layer
+verification tests developed subsequently. They do not establish
+that the proposed tests are effective in physical robots, or
+that their adoption would constitute regulatory compliance.

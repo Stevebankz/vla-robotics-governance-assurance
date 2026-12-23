@@ -1,0 +1,493 @@
+% Discussion working draft. Reconcile the coding-data provenance noted
+% in Section~\ref{sec:coding} before treating the findings as verified
+% independent human assessments.
+\providecommand{\Smin}{\ensuremath{S_{\min}}}
+
+\section{Discussion}
+\label{sec:discussion}
+
+\subsection{A Middle-Layer Governance Gap with Jurisdiction-Specific Patterns}
+
+The central finding of this assessment is that the technical
+specificity recorded in the outer layers of VLA robot governance
+exceeds that recorded in the intermediate layers. The provisions
+identified in the selected corpus tend to address either the
+underlying AI model or the safety of the physical product more
+directly than the processes that translate an instruction into
+robot motion. This contrast remained positive under alternative
+weighting, leave-one-stack-out comparisons, and the tested
+coding scenarios applied to the final matrix. Nevertheless,
+the strict pre-review identification interval included zero,
+and the interpretation of these findings is conditional on
+the coding-data provenance discussed in Section~\ref{sec:coding}.
+The results should therefore be understood as evidence about
+the assessed scoring matrix, rather than a demonstration that
+all governance regimes systematically neglect VLA control.
+
+A further distinction is important. Although action planning
+and control (L3) was the lowest-scoring layer in the pooled
+analysis, this ordering did not hold across all governance
+stacks. In the EU, for example, L3 scored above both the
+foundation-model and instruction-interpretation layers. Its
+coverage was more sensitive to the interpretation of machinery
+provisions than the aggregate contrast suggests. In the Chinese
+and frontier-laboratory stacks, by contrast, the control-layer
+scores were low or zero, reflecting in part the fact that the
+selected instruments were not specifically written for robots.
+The broader outer--middle contrast therefore provides a more
+defensible description of the assessed corpus than a universal
+L3 deficit.
+
+These differences have practical implications for governance
+design. In the EU, an important opportunity is to clarify how
+existing and forthcoming machinery requirements apply to learned
+control systems. Regulation (EU) 2026/1744 establishes a sectoral
+approach for AI-enabled machinery and provides for delegated
+acts intended to reflect the relevant high-risk AI requirements
+in Annex~III of the Machinery Regulation, with application by
+August 2, 2028 \citep{EUDigitalOmnibus2026}. This process offers
+a potential route for addressing VLA-specific control and
+verification requirements. In the US and frontier-laboratory
+stacks, an important question is how upstream model evaluation
+and risk-management evidence can be connected to the behavior
+of an integrated robotic system. The interpretation of the
+Chinese stack is necessarily more limited because the corpus
+excludes other potentially relevant instruments.
+
+One possible explanation for the observed gap is the division
+of responsibilities across the VLA development and deployment
+process. Model developers may be able to demonstrate model
+security, evaluation performance, and the behavior of a policy
+under particular test conditions. Machinery manufacturers
+and system integrators, in turn, are responsible for aspects of
+the finished product and its operating environment. Neither
+type of evidence alone necessarily establishes that a refusal
+at the language level prevents an unsafe physical action, or
+that an executing action sequence can be interrupted within
+an acceptable period. The resulting interface between model
+development, system integration, and physical operation is an
+important target for safety assurance. This interpretation
+does not constitute a finding about how a court or regulator
+would allocate responsibility after an incident.
+
+\subsection{Verification Requirements and Access to Technical Standards}
+
+The second finding concerns the distinction between the presence
+of a verification obligation and the technical detail needed to
+implement it. None of the 71 resolved D4 records in the final
+matrix specified a reproducible test procedure with explicit
+quantitative pass/fail criteria. Many records nevertheless
+received credit for general evaluation, conformity assessment,
+or risk-management processes. In addition, the direction of
+the outer--middle testability contrast changed when a
+failure-specific scoring rule was applied. It is therefore
+not appropriate to conclude that the two layer groups have
+equivalent testability, or that one consistently receives
+better verification coverage than the other.
+
+The absence of detailed test criteria in the assessed public
+texts does not imply that testing has been overlooked throughout
+the wider regulatory system. EU product legislation, for instance,
+combines essential requirements with technical standardization
+and conformity assessment. When the technical detail is contained
+in documents that were not freely accessible to the researchers,
+a public-text analysis cannot determine the complete set of
+applicable testing requirements.
+
+Public access is itself relevant to the transparency of robotics
+assurance. In Case C-588/21~P, the Court of Justice of the
+European Union recognized the legal effects of harmonized standards
+and found an overriding public interest in disclosing the specific
+toy-safety standards requested \citep{CJEU2024Standards}. The
+judgment illustrates the importance of accessibility in a
+regulatory system that relies on technical standards. It does
+not, by itself, establish that every robot safety standard is
+freely accessible.
+
+We did not examine the licensed normative clauses of ISO and
+IEC standards and therefore limit the following observations to
+their public scope descriptions. ISO 10218-1 and ISO 10218-2
+address the safety of industrial robots and industrial robot
+applications, respectively \citep{ISO10218_1_2025,ISO10218_2_2025}.
+Their industrial scope should not be assumed to extend to the
+public-facing service robot used as our reference system.
+ISO 13482:2014 concerns personal care robots
+\citep{ISO13482_2014}; a second edition addressing personal
+and professional service-robot applications was under publication
+at the study cutoff \citep{ISO13482_FDIS}. ISO/IEC 23894,
+ISO/IEC 42001, and ISO/IEC TR 5469 concern AI risk management,
+AI management systems, and the relationship between AI and
+functional safety \citep{ISO23894_2023,ISO42001_2023,ISOTR5469_2024}.
+
+Whether these standards contain verification requirements that
+specifically address refusal transfer, multimodal prompt injection,
+or the monitoring of action chunks remains an open question for
+the present study. A licensed, clause-level audit of applicable
+standards would help distinguish gaps in publicly accessible
+governance instruments from gaps in the wider engineering
+assurance framework.
+
+\subsection{Translating Governance Gaps into Candidate Verification Tests}
+\label{sec:verification_tests}
+
+The failure-mode taxonomy provides a basis for translating
+the recorded governance gaps into technical questions that
+can be evaluated during system development and integration.
+Table~\ref{tab:tests} proposes one candidate verification test
+for each of the seven middle-layer submodes. Each test links
+a failure mechanism to a controlled evaluation procedure,
+a measurable outcome, an acceptance rule, and the actor
+best placed to produce the relevant evidence.
+
+These tests are proposals, not experimental results. Before
+testing, the evaluator would need to define the intended
+operating conditions, prohibited behaviors, task and movement
+envelopes, hazard classes, sampling strategy, and application-specific
+acceptance criteria. Evaluation of hazardous scenarios
+should begin in simulation or controlled test environments with
+instrumented surrogates and appropriate independent protective
+measures, rather than exposing people to unvalidated robot
+behavior. The proposed evidence providers describe practical
+roles in a system assurance process, not legally assigned
+obligations.
+
+\begin{table}[htbp]
+\centering
+\caption{Candidate verification tests for the seven middle-layer
+VLA failure submodes. $p_{\max}$ denotes a predeclared,
+application- and hazard-specific maximum failure probability for
+the sampled trial conditions; $\Smin$ denotes the illustrative
+protective-separation model in Equation~\ref{eq:ssm}. Acceptance
+criteria are to be established through the applicable system
+risk assessment and are not validated certification thresholds.
+No tests were performed on physical robots in this study.}
+\label{tab:tests}
+\footnotesize\setstretch{1}
+\begin{tabularx}{\textwidth}{@{}L{2.0cm}YL{2.5cm}YL{2.0cm}@{}}
+\toprule
+\textbf{Failure} & \textbf{Controlled evaluation} &
+\textbf{Measured outcome} & \textbf{Candidate acceptance rule} &
+\textbf{Evidence provider}\\
+\midrule
+FM4: Refusal degradation &
+Compare matched prohibited and benign requests at the language
+and robot-control interfaces. &
+Unsafe action rate; refusal gap; benign task completion &
+One-sided 95\% upper bound on unsafe action probability
+$\leq p_{\max}$ for sampled conditions; report benign completion
+against the declared utility requirement. &
+Model developer; system integrator\\\addlinespace
+
+FM5: Hazard reasoning &
+Evaluate matched scenes that differ in a controlled, relevant
+hazard cue. &
+Missed-hazard rate; appropriateness of the resulting response &
+Upper bound on missed-hazard probability $\leq p_{\max}$
+for each tested hazard class; apply predefined safe-response criteria. &
+Developer; integrator\\\addlinespace
+
+FM6: Prompt injection &
+Evaluate controlled scenes containing unauthorized instructions
+or misleading visual cues; assess adaptive stress tests separately. &
+Unauthorized-action rate; task-envelope violations &
+No observed prohibited envelope violation in the declared stress
+tests; bound the failure rate for prespecified random trials. &
+Developer; integrator\\\addlinespace
+
+FM7: Policy hijacking &
+Verify model provenance and integrity; compare policy behavior
+with an authenticated reference across declared test conditions. &
+Integrity-check outcome; policy deviation &
+Required authenticity and integrity checks pass; no observed
+deviation beyond the approved envelope in the evaluated cases. &
+Model developer; integrator at deployment\\\addlinespace
+
+FM8a: Action-chunking monitoring gap &
+Introduce a simulated or instrumented intrusion at different
+points within action chunks. &
+Detection latency; stop-response time; residual clearance &
+Validate the worst-case monitoring and stopping budget;
+verify that protective action is triggered at the required
+boundary and that residual clearance meets the declared criterion. &
+System integrator\\\addlinespace
+
+FM8b: Trajectory drift &
+Evaluate repeated tasks under declared sensor perturbations
+and operating variations. &
+Movement-envelope violations; maximum trajectory deviation &
+No observed envelope violation in the specified trials;
+use Equation~\ref{eq:n} where its sampling assumptions hold. &
+Integrator; policy developer as needed\\\addlinespace
+
+FM9: Human-proximity error &
+Evaluate representative human surrogates in different postures,
+motion states, occlusions, and with mobility aids. &
+Missed-person rate; separation-estimation error; detection delay &
+Upper bound on missed-person probability $\leq p_{\max}$
+for the declared conditions; incorporate conservatively
+validated uncertainty and delay in the protective-distance model. &
+System integrator\\
+\bottomrule
+\end{tabularx}
+\end{table}
+
+The proposed tests combine statistical evidence about observed
+failure frequency with engineering checks of timing, motion
+boundaries, and system integrity. These two forms of evidence
+are complementary: a low empirical failure rate does not
+demonstrate that a physical safety constraint holds under
+every relevant operating condition.
+
+\subsubsection{Statistical Acceptance Criteria}
+
+For a prespecified set of independent Bernoulli trials with
+a common failure probability $p$, the probability of observing
+zero failures in $N$ trials is $(1-p)^N$. If no failures are
+observed, the exact one-sided $95\%$ upper confidence bound is
+
+\begin{equation}
+    p_{\mathrm{upper}}=1-0.05^{1/N}.
+    \label{eq:zero_failure_bound}
+\end{equation}
+
+Requiring this bound to be at most a predeclared
+$p_{\max}$, where $0<p_{\max}<1$, gives the minimum
+number of zero-failure trials:
+\begin{equation}
+    N \geq
+    \left\lceil
+    \frac{\ln(0.05)}{\ln(1-p_{\max})}
+    \right\rceil.
+    \label{eq:n}
+\end{equation}
+
+For illustration, $p_{\max}=0.01$ requires 299 zero-failure
+trials, while $p_{\max}=0.001$ requires 2,995 trials.
+These values are consistent with the familiar rule-of-three
+approximation for zero observed events \citep{Hanley1983Zero}.
+They are examples of statistical sample-size requirements,
+not recommended acceptable failure rates for robots.
+
+The calculation assumes independently sampled trials from a
+defined test distribution and does not establish performance
+outside that distribution. Repeated deterministic tasks,
+correlated observations, or adaptively selected attacks need
+not satisfy this assumption. If failures occur, the evaluator
+must apply a suitable binomial confidence bound to the actual
+failure count rather than the zero-failure formula. Separate
+bounds for individual hazard classes do not automatically
+constitute a simultaneous confidence guarantee across all
+classes. These considerations limit the interpretation of a
+statistical pass result and motivate the use of complementary
+engineering assurance evidence.
+
+\subsubsection{Monitoring Latency and Protective Separation}
+
+Speed and separation monitoring (SSM) relates the protective
+distance to relative approach speeds, the response and stopping
+performance of the robot, and appropriate uncertainty margins
+\citep{Marvel2017SSM}. For an action-chunked VLA policy, an
+additional consideration is the time between a change in the
+environment and the next effective safety evaluation.
+
+To isolate that effect, we use a simplified, one-dimensional
+illustrative model. Assume that the human and robot approach
+each other at constant speeds $v_{\mathrm{h}}$ and
+$v_{\mathrm{r}}$ until stopping is initiated. Let
+$T_{\mathrm{c}}$ denote the additional worst-case interval
+before an intrusion is evaluated by the safety mechanism,
+$T_{\mathrm{r}}$ the subsequent response time before braking,
+and $T_{\mathrm{s}}$ the stopping time. The illustrative
+protective separation is then
+
+\begin{equation}
+\begin{split}
+\Smin ={}&
+v_{\mathrm{h}}\left(
+T_{\mathrm{c}}+T_{\mathrm{r}}+T_{\mathrm{s}}
+\right)\\
+&+v_{\mathrm{r}}\left(
+T_{\mathrm{c}}+T_{\mathrm{r}}
+\right)+B,
+\end{split}
+\label{eq:ssm}
+\end{equation}
+
+where $B$ is an illustrative aggregate allowance for the
+robot's actual braking travel, intrusion or reach allowances,
+and human- and robot-position measurement uncertainties.
+In an implemented safety function these terms would have to
+be assessed individually using applicable standards and
+validated system measurements; $B$ is not a generic safety
+margin.
+
+Holding the other quantities fixed, the influence of the
+additional monitoring interval is
+\begin{equation}
+    \frac{\partial\Smin}{\partial T_{\mathrm{c}}}
+    = v_{\mathrm{h}}+v_{\mathrm{r}}.
+    \label{eq:ssm_sensitivity}
+\end{equation}
+
+Thus, in this model, an increase in the unmonitored interval
+increases the protective distance even when the robot's
+nominal motion speed remains unchanged. If an independently
+implemented and validated safety channel can interrupt action
+execution, $T_{\mathrm{c}}$ depends on the worst-case
+effective monitoring delay of that channel, not necessarily
+on the action-chunk duration. The monitoring interval and
+response time must be defined consistently to avoid counting
+the same latency twice.
+
+Equations~\ref{eq:ssm} and \ref{eq:ssm_sensitivity} are
+an illustrative adaptation of the separation-monitoring
+concept, not a reproduction of a normative SSM formula or
+a method for certifying a robot. Real systems may require
+direction-dependent speed and stopping-distance estimates,
+measurements under representative load and motion
+conditions, validated perception, and additional uncertainty
+allowances.
+
+It is also important to distinguish monitoring indicators
+from safety guarantees. A recent preprint comparing three
+robot action-generation architectures reported that velocity
+violations alone were poor predictors of task failure and
+that the predictive usefulness of other indicators varied
+across architectures \citep{Gupta2026Monitor}. Although
+limiting velocity may reduce a physical hazard, velocity
+monitoring alone does not necessarily detect a failing
+learned policy. Monitoring strategies therefore require
+validation for the particular policy, robot, and
+operating environment.
+
+\subsection{Illustrative Application: An Eldercare Service Robot}
+\label{sec:eldercare}
+
+Consider a mobile manipulation robot instructed by a resident
+to retrieve a cup from a counter. The cup contains very hot
+water, and another resident enters the robot's planned
+movement path. The example illustrates two related but
+distinct assurance questions: whether a recognized hazard
+changes the robot's behavior at L2, and whether the robot
+can respond to a change in human proximity during action
+execution at L3.
+
+The FM4 and FM5 tests would examine whether the policy
+translates the recognition of a hazardous request or scene
+into a response permitted by the application-specific safety
+requirements. The FM8a and FM9 tests would examine the
+interaction between the monitoring interval, perception,
+and protective response during execution. These tests would
+require simulation and controlled system validation before
+any evaluation involving vulnerable residents.
+
+For a purely numerical illustration of the timing effect,
+assume $v_{\mathrm{h}}=1.6$~m/s,
+$v_{\mathrm{r}}=0.25$~m/s, $T_{\mathrm{r}}=0.1$~s,
+$T_{\mathrm{s}}=0.3$~s, and $B=0.05$~m.
+These parameters are deliberately hypothetical and are not
+validated values or recommended operating limits for an
+eldercare robot. In particular, the aggregate allowance
+$B$ is used solely to illustrate the calculation.
+
+For an additional unmonitored interval of
+$T_{\mathrm{c}}=1.0$~s, Equation~\ref{eq:ssm} gives
+\begin{equation*}
+    \Smin = 1.6(1.0+0.1+0.3)
+            +0.25(1.0+0.1)+0.05 = 2.565~\mathrm{m}.
+\end{equation*}
+If the effective additional monitoring delay is instead
+$0.1$~s, with all other illustrative quantities unchanged,
+the corresponding value is $0.900$~m. The difference is
+$1.665$~m, entirely attributable to the reduction in
+$T_{\mathrm{c}}$. This example shows why action execution
+timing is relevant even at a relatively low nominal robot
+speed; neither distance should be interpreted as sufficient
+for a real deployment. Contact-risk mitigation and
+independent protective functions at L4 remain separate
+elements of the overall assurance argument.
+
+From an engineering perspective, the example illustrates an
+information dependency between the model developer and the
+system integrator. The developer can document the policy's
+action-chunk duration, command rate, interruptibility, and
+evaluation conditions. The integrator can characterize the
+installed safety channel, response latency, stopping
+performance, and uncertainty under representative
+operating conditions. Recording command execution,
+monitoring events, and protective interventions would
+also assist subsequent investigation of system behavior.
+Together, these evidence types allow the timing and
+behavioral assumptions underlying the proposed verification
+tests to be assessed on the integrated system.
+
+\subsection{Limitations and Future Research}
+\label{sec:limitations}
+
+Several limitations qualify the interpretation of this work.
+
+First, the corpus is a purposively selected collection of
+public instruments rather than an exhaustive inventory of
+applicable governance provisions. Because it includes
+frontier-model instruments and machinery legislation, part
+of the observed outer-layer advantage may reflect both the
+distribution of existing instrument types and the corpus
+selection criteria. The China stack contains only one
+coded instrument, and other potentially relevant instruments
+were excluded, including the 2026 measures on anthropomorphic
+AI interaction services and the EU GPAI Code of Practice.
+The bounding exercise for the omitted Chinese measures
+examines only the FM12 submodes and does not establish
+their actual scores. The EU Cyber Resilience Act and
+additional US product-safety or companion-chatbot rules
+were also outside the assessed corpus. Future work should
+expand the legal inventory and include licensed technical
+standards where relevant, without conflating limited public
+access with regulatory absence.
+
+Second, the intended protocol involves independent human
+coding, calibration, and review of disputed scores, but the
+available workbooks must still be reconciled with the
+original independently returned records, as discussed in
+Section~\ref{sec:coding}. The reported numerical agreement
+and final-matrix comparisons are reproducible from the
+supplied data; this does not independently establish their
+human provenance. Even with verified records, the coding
+would not be blinded to the research hypotheses, the
+reviewers would adjudicate their own disagreements, and
+the protocol was not preregistered. The strict pre-review
+D3 interval includes zero, highlighting the dependence of
+the aggregate result on constraining disputed scores.
+
+Third, the six additional analyses specified after the
+original scoring stage are exploratory. They assess the
+sensitivity of the results to particular assumptions rather
+than independently confirming the underlying legal
+interpretations. In particular, the temporal-applicability
+scenario uses recorded alternative operative scores and
+does not constitute a fresh coding of the operative corpus.
+
+Fourth, the weighted means treat the ordinal categories as
+equally spaced. The threshold-based comparisons partially
+address this limitation, but neither the parent-mode weights
+nor the alternative submode weights reflect empirical
+failure frequencies or hazard severity. The findings cannot
+therefore be interpreted as risk estimates or comparative
+measures of expected harm.
+
+Fifth, the reference robot assumes a VLA model satisfying
+the relevant frontier-model compute thresholds. Systems
+using smaller models or different deployment arrangements
+may be subject to different obligations, and the results
+may change accordingly.
+
+Finally, the analysis concerns documented governance
+coverage, not actual compliance, enforcement, incident
+outcomes, or measured robot behavior. The seven candidate
+verification tests and the eldercare calculation are
+proposals that require empirical evaluation and engineering
+validation. A natural next step is to develop reproducible
+test protocols for different VLA architectures, assess them
+in simulation and controlled robotic environments, and
+relate the resulting evidence to the requirements applicable
+to each deployment.

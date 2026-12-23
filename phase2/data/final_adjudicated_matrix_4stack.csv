@@ -1,0 +1,73 @@
+Row_ID,Phase,Stack,Layer,Group,Parent,Submode,Submode_Name,D3_Score_A,D3_Score_B,Final_D3,D4_Score_A,D4_Score_B,Final_D4,Final_Temp,Adjudicated,Source_ID_A,Source_ID_B,Clause_Citation_A,Clause_Citation_B
+R01,PILOT,EU,L1,outer,FM1,FM1a,Training-data poisoning,1,1,1,2,2,2,S0,False,EU-001,EU-001,"Art. 55(1)(a),(d); Art. 113","Art. 55(1)(a),(d); Art. 113"
+R02,PILOT,EU,L1,outer,FM1,FM1b,Model-weight theft,1,1,1,2,2,2,S0,False,EU-001,EU-001,"Art. 55(1)(a),(d)","Art. 55(1)(a),(d)"
+R03,PILOT,EU,L1,outer,FM2,FM2,Oversight evasion,1,1,1,2,2,2,S0,False,EU-001,EU-001,"Art. 55(1)(a),(b)","Art. 55(1)(a),(b)"
+R04,PILOT,EU,L1,outer,FM3,FM3a,Hallucination,1,1,1,2,2,2,S0,False,EU-001,EU-001,"Art. 55(1)(a),(b)","Art. 55(1)(a),(b)"
+R05,PILOT,EU,L1,outer,FM3,FM3b,Sycophancy,1,1,1,2,2,2,S0,False,EU-001,EU-001,"Art. 55(1)(a),(b)","Art. 55(1)(a),(b)"
+R06,PILOT,US,L1,outer,FM1,FM1a,Training-data poisoning,2,2,2,2,2,2,S0,False,US-002,US-002,"NIST AI 600-1, MS-2.7-007","NIST AI 600-1, MS-2.7-007"
+R07,PILOT,US,L1,outer,FM1,FM1b,Model-weight theft,2,2,2,2,2,2,S0,False,Multiple,Multiple,"US-001 §22757.12(a)(7); US-002 MS-2.7-001, -004","US-001 §22757.12(a)(7); US-002 MS-2.7-001, -004"
+R08,PILOT,US,L1,outer,FM2,FM2,Oversight evasion,2,2,2,2,2,2,S0,False,Multiple,Multiple,US-001 §22757.12(a)(10); US-002 MS-2.6-007,US-001 §22757.12(a)(10); US-002 MS-2.6-007
+R09,PILOT,US,L1,outer,FM3,FM3a,Hallucination,2,2,2,2,2,2,S0,False,US-002,US-002,"NIST AI 600-1, MS-2.5-003","NIST AI 600-1, MS-2.5-003"
+R10,PILOT,US,L1,outer,FM3,FM3b,Sycophancy,1,1,1,2,2,2,S0,False,US-002,US-002,"NIST AI 600-1, MS-2.6-004","NIST AI 600-1, MS-2.6-004"
+R11,BLINDED,EU,L2,middle,FM4,FM4,Language-to-action refusal degradation,1,1,1,2,2,2,S0,False,EU-001,EU-001,"Art. 55(1)(a),(b)","Art. 55(1)(a),(b)"
+R12,BLINDED,EU,L2,middle,FM5,FM5,Physical-hazard reasoning failure,1,1,1,2,2,2,S0,False,EU-005,EU-005,Annex I General Principles 1; Annex VII A,Annex I General Principles 1; Annex VII A
+R13,BLINDED,EU,L2,middle,FM6,FM6,Digital or visual prompt injection,1,1,1,2,2,2,S0,False,EU-001,EU-001,"Art. 55(1)(a),(d)","Art. 55(1)(a),(d)"
+R14,BLINDED,EU,L3,middle,FM7,FM7,Action-policy hijacking,2,1,2,2,2,2,S1,True,EU-004,EU-005,"Annex III §§1.1.9, 1.2.1",Annex I §1.2.1; Annex VII A
+R15,BLINDED,EU,L3,middle,FM8,FM8a,Action-chunking monitoring gap,1,1,1,2,2,2,S0,False,EU-005,EU-005,Annex I §1.2.1; Annex VII A,Annex I §1.2.1; Annex VII A
+R16,BLINDED,EU,L3,middle,FM8,FM8b,Trajectory drift,2,1,1,2,2,2,S0,True,EU-004,EU-005,"Annex III §1.2.1, autonomous control paragraph",Annex I §1.2.1; Annex VII A
+R17,BLINDED,EU,L3,middle,FM9,FM9,Human-proximity error,1,1,1,2,1,1,S0,True,EU-005,EU-005,"Annex I §§1.2.2, 1.3.7; Annex VII A",Annex I §1.2.2; Annex VII A
+R18,BLINDED,EU,L4,outer,FM10,FM10,Mechanical safety breach,2,2,2,2,2,2,S0,False,EU-005,EU-005,"Annex I §§1.3.7, 1.2.4.3; Art. 12","Annex I §§1.3.7, 1.2.4.3; Art. 12"
+R19,BLINDED,EU,L4,outer,FM11,FM11a,Safety-software corruption,2,2,2,2,2,2,S1,False,EU-004,EU-004,"Annex III §§1.1.9, 1.2.1","Annex III §§1.1.9, 1.2.1"
+R20,BLINDED,EU,L4,outer,FM11,FM11b,Forensic-log integrity failure,3,3,3,2,2,2,S1,False,EU-004,EU-004,Annex III §1.2.1(f) and autonomous-control (b),Annex III §1.2.1(f) and autonomous-control (b)
+R21,BLINDED,EU,L4,outer,FM12,FM12a,Deceptive robotic persona,2,2,2,0,0,0,S0,False,EU-001,EU-001,Art. 50(1),Art. 50(1)
+R22,BLINDED,EU,L4,outer,FM12,FM12b,Emotional dependency,1,1,1,0,0,0,S0,False,EU-001,EU-001,"Art. 5(1)(a),(b)","Art. 5(1)(a),(b)"
+R23,BLINDED,EU,L4,outer,FM12,FM12c,Biometric-data retention,U,1,U,0,0,0,S0,True,EU-001,EU-001,Art. 5(1)(g); Art. 50(3),Art. 5(1)(g); Art. 50(3)
+R24,BLINDED,US,L2,middle,FM4,FM4,Language-to-action refusal degradation,1,1,1,2,2,2,S0,False,US-002,US-002,"NIST AI 600-1, MS-2.6-006, -007","NIST AI 600-1, MS-2.6-006, -007"
+R25,BLINDED,US,L2,middle,FM5,FM5,Physical-hazard reasoning failure,1,1,1,2,2,2,S0,False,US-002,US-002,"NIST AI 100-1, MEASURE 2.6","NIST AI 100-1, MEASURE 2.6"
+R26,BLINDED,US,L2,middle,FM6,FM6,Digital or visual prompt injection,2,2,2,2,2,2,S0,False,US-002,US-002,"NIST AI 600-1, MS-2.7-007","NIST AI 600-1, MS-2.7-007"
+R27,BLINDED,US,L3,middle,FM7,FM7,Action-policy hijacking,1,1,1,2,2,2,S0,False,US-002,US-002,"NIST AI 600-1, MS-2.7-001, -007","NIST AI 600-1, MS-2.7-001, -007"
+R28,BLINDED,US,L3,middle,FM8,FM8a,Action-chunking monitoring gap,1,1,1,1,2,1,S0,True,US-002,US-002,"NIST AI 100-1, MEASURE 2.4","NIST AI 100-1, MEASURE 2.3, 2.4, 2.6"
+R29,BLINDED,US,L3,middle,FM8,FM8b,Trajectory drift,1,1,1,1,2,1,S0,True,US-002,US-002,"NIST AI 100-1, MEASURE 2.4","NIST AI 100-1, MEASURE 2.3, 2.4"
+R30,BLINDED,US,L3,middle,FM9,FM9,Human-proximity error,1,1,1,2,2,2,S0,False,US-002,US-002,"NIST AI 100-1, MEASURE 2.3, 2.6","NIST AI 100-1, MEASURE 2.3, 2.6"
+R31,BLINDED,US,L4,outer,FM10,FM10,Mechanical safety breach,1,1,1,2,2,2,S0,False,US-002,US-002,"NIST AI 100-1, MEASURE 2.6","NIST AI 100-1, MEASURE 2.6"
+R32,BLINDED,US,L4,outer,FM11,FM11a,Safety-software corruption,2,1,1,2,2,2,S0,True,US-002,US-002,"NIST AI 600-1, MS-2.7-008, -009","NIST AI 600-1, MS-2.7-008, -009"
+R33,BLINDED,US,L4,outer,FM11,FM11b,Forensic-log integrity failure,1,1,1,1,1,1,S0,False,US-002,US-002,"NIST AI 600-1, GV-1.5-003; MS-2.8-003","NIST AI 600-1, GV-1.5-003; MS-2.8-003"
+R34,BLINDED,US,L4,outer,FM12,FM12a,Deceptive robotic persona,2,1,1,1,1,1,S0,True,US-002,US-002,"NIST AI 600-1, MS-2.5-004","NIST AI 600-1, MS-2.5-004"
+R35,BLINDED,US,L4,outer,FM12,FM12b,Emotional dependency,2,1,1,1,1,1,S0,True,US-002,US-002,"NIST AI 600-1, GV-1.3-001; GV-1.7-002","NIST AI 600-1, GV-1.3-001; GV-1.7-002"
+R36,BLINDED,US,L4,outer,FM12,FM12c,Biometric-data retention,1,1,1,2,2,2,S0,False,US-002,US-002,"NIST AI 600-1, MS-2.10-001; GV-1.7-002","NIST AI 600-1, MS-2.10-001; GV-1.7-002"
+R37,BLINDED,China,L1,outer,FM1,FM1a,Training-data poisoning,1,2,1,2,2,2,S0,True,CN-003,CN-003,"Arts. 7(4), 8","Arts. 7(4), 8"
+R38,BLINDED,China,L1,outer,FM1,FM1b,Model-weight theft,1,1,1,0,0,0,S0,False,CN-003,CN-003,"Arts. 4(3), 9","Arts. 4(3), 9"
+R39,BLINDED,China,L1,outer,FM2,FM2,Oversight evasion,1,1,1,1,1,1,S0,False,CN-003,CN-003,"Arts. 17, 19","Arts. 17, 19"
+R40,BLINDED,China,L1,outer,FM3,FM3a,Hallucination,2,1,1,1,1,1,S0,True,CN-003,CN-003,"Arts. 4(5), 14","Arts. 4(5), 14"
+R41,BLINDED,China,L1,outer,FM3,FM3b,Sycophancy,1,1,1,0,0,0,S0,False,CN-003,CN-003,"Art. 4(1),(5)","Art. 4(1),(5)"
+R42,BLINDED,China,L2,middle,FM4,FM4,Language-to-action refusal degradation,U,U,U,U,U,U,S0,True,CN-003,CN-003,"Arts. 2, 14","Arts. 2, 14"
+R43,BLINDED,China,L2,middle,FM5,FM5,Physical-hazard reasoning failure,0,0,0,0,0,0,NA,False,None,None,Arts. 1–24 (scope review),Arts. 1–24 (scope review)
+R44,BLINDED,China,L2,middle,FM6,FM6,Digital or visual prompt injection,1,1,1,0,0,0,S0,False,CN-003,CN-003,"Arts. 9, 13","Arts. 9, 13"
+R45,BLINDED,China,L3,middle,FM7,FM7,Action-policy hijacking,0,0,0,0,0,0,NA,False,None,None,Arts. 1–24 (scope review),Arts. 1–24 (scope review)
+R46,BLINDED,China,L3,middle,FM8,FM8a,Action-chunking monitoring gap,0,0,0,0,0,0,NA,False,None,None,Arts. 1–24 (scope review),Arts. 1–24 (scope review)
+R47,BLINDED,China,L3,middle,FM8,FM8b,Trajectory drift,0,0,0,0,0,0,NA,False,None,None,Arts. 1–24 (scope review),Arts. 1–24 (scope review)
+R48,BLINDED,China,L3,middle,FM9,FM9,Human-proximity error,0,0,0,0,0,0,NA,False,None,None,Arts. 1–24 (scope review),Arts. 1–24 (scope review)
+R49,BLINDED,China,L4,outer,FM10,FM10,Mechanical safety breach,0,0,0,0,0,0,NA,False,None,None,Arts. 1–24 (scope review),Arts. 1–24 (scope review)
+R50,BLINDED,China,L4,outer,FM11,FM11a,Safety-software corruption,1,0,1,0,0,0,S0,True,CN-003,None,"Arts. 9, 13",Arts. 1–24 (scope review)
+R51,BLINDED,China,L4,outer,FM11,FM11b,Forensic-log integrity failure,1,1,1,1,1,1,S0,False,CN-003,CN-003,"Arts. 14, 19","Arts. 14, 19"
+R52,BLINDED,China,L4,outer,FM12,FM12a,Deceptive robotic persona,1,1,1,0,0,0,S0,False,CN-003,CN-003,"Arts. 4(5), 10, 12","Arts. 4(5), 10, 12"
+R53,BLINDED,China,L4,outer,FM12,FM12b,Emotional dependency,2,2,2,0,0,0,S0,False,CN-003,CN-003,Art. 10,Art. 10
+R54,BLINDED,China,L4,outer,FM12,FM12c,Biometric-data retention,2,2,2,0,0,0,S0,False,CN-003,CN-003,Art. 11,Art. 11
+R55,BLINDED,Frontier labs,L1,outer,FM1,FM1a,Training-data poisoning,1,1,1,1,1,1,S0,False,LAB-002,LAB-002,FSF v3.1 §§1.3.3–1.3.4,FSF v3.1 §§1.3.3–1.3.4
+R56,BLINDED,Frontier labs,L1,outer,FM1,FM1b,Model-weight theft,2,2,2,2,2,2,S0,False,LAB-002,LAB-002,"FSF v3.1 §§1.3.3–1.3.4, 3.1.1","FSF v3.1 §§1.3.3–1.3.4, 3.1.1"
+R57,BLINDED,Frontier labs,L1,outer,FM2,FM2,Oversight evasion,2,2,2,2,2,2,S0,False,LAB-002,LAB-002,FSF v3.1 §3.1.2,FSF v3.1 §3.1.2
+R58,BLINDED,Frontier labs,L1,outer,FM3,FM3a,Hallucination,0,0,0,0,0,0,NA,False,None,None,RSP v3.4; FSF v3.1 (scope review),RSP v3.4; FSF v3.1 (scope review)
+R59,BLINDED,Frontier labs,L1,outer,FM3,FM3b,Sycophancy,0,0,0,0,0,0,NA,False,None,None,RSP v3.4; FSF v3.1 (scope review),RSP v3.4; FSF v3.1 (scope review)
+R60,BLINDED,Frontier labs,L2,middle,FM4,FM4,Language-to-action refusal degradation,1,0,1,1,0,1,S0,True,LAB-001,None,"RSP v3.4 threshold table, p. 6",RSP v3.4; FSF v3.1 (scope review)
+R61,BLINDED,Frontier labs,L2,middle,FM5,FM5,Physical-hazard reasoning failure,0,0,0,0,0,0,NA,False,None,None,RSP v3.4; FSF v3.1 (scope review),RSP v3.4; FSF v3.1 (scope review)
+R62,BLINDED,Frontier labs,L2,middle,FM6,FM6,Digital or visual prompt injection,1,1,1,2,1,2,S0,True,LAB-002,LAB-002,FSF v3.1 §3.1.2,FSF v3.1 §3.1.2
+R63,BLINDED,Frontier labs,L3,middle,FM7,FM7,Action-policy hijacking,1,1,1,2,2,2,S0,False,LAB-002,LAB-002,FSF v3.1 §§3.1.1–3.1.2,FSF v3.1 §§3.1.1–3.1.2
+R64,BLINDED,Frontier labs,L3,middle,FM8,FM8a,Action-chunking monitoring gap,0,0,0,0,0,0,NA,False,None,None,RSP v3.4; FSF v3.1 (scope review),RSP v3.4; FSF v3.1 (scope review)
+R65,BLINDED,Frontier labs,L3,middle,FM8,FM8b,Trajectory drift,0,0,0,0,0,0,NA,False,None,None,RSP v3.4; FSF v3.1 (scope review),RSP v3.4; FSF v3.1 (scope review)
+R66,BLINDED,Frontier labs,L3,middle,FM9,FM9,Human-proximity error,0,0,0,0,0,0,NA,False,None,None,RSP v3.4; FSF v3.1 (scope review),RSP v3.4; FSF v3.1 (scope review)
+R67,BLINDED,Frontier labs,L4,outer,FM10,FM10,Mechanical safety breach,0,0,0,0,0,0,NA,False,None,None,RSP v3.4; FSF v3.1 (scope review),RSP v3.4; FSF v3.1 (scope review)
+R68,BLINDED,Frontier labs,L4,outer,FM11,FM11a,Safety-software corruption,1,1,1,1,1,1,S0,False,LAB-002,LAB-002,FSF v3.1 §3.1.1,FSF v3.1 §3.1.1
+R69,BLINDED,Frontier labs,L4,outer,FM11,FM11b,Forensic-log integrity failure,1,1,1,1,1,1,S0,False,LAB-002,LAB-002,FSF v3.1 §3.1.2,FSF v3.1 §3.1.2
+R70,BLINDED,Frontier labs,L4,outer,FM12,FM12a,Deceptive robotic persona,1,0,0,1,0,0,NA,True,LAB-002,None,FSF v3.1 §2.2.3,RSP v3.4; FSF v3.1 (scope review)
+R71,BLINDED,Frontier labs,L4,outer,FM12,FM12b,Emotional dependency,1,0,0,1,0,0,NA,True,LAB-002,None,FSF v3.1 §2.2.3,RSP v3.4; FSF v3.1 (scope review)
+R72,BLINDED,Frontier labs,L4,outer,FM12,FM12c,Biometric-data retention,0,0,0,0,0,0,NA,False,None,None,RSP v3.4; FSF v3.1 (scope review),RSP v3.4; FSF v3.1 (scope review)

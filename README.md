@@ -1,33 +1,81 @@
-# Governance assurance for Vision–Language–Action robots
+# From Language to Motion: Governance Gaps in Vision–Language–Action Robot Safety
 
-Reproducibility materials for a **bounded comparative evidence study** of robotics and frontier-AI governance, with a source cutoff of **18 December 2026**.
+Research working materials and computational reproduction for a bounded, failure-mode-based assessment of publicly accessible VLA robot governance. Target venue: *Frontiers in Robotics and AI* (Original Research working draft). Corpus cutoff: **18 December 2026**.
 
-## Research design
+> **Data status — exploratory computational audit, not validated independent human coding.** The four-stack scoring files supplied for this analysis retain explicit practice/simulation labels, and their recorded ratings and notes match earlier practice files. The authors report an independent human coding process; the archived practice-labelled records have not been reconciled with original independently returned workbooks. The numerical results below reproduce the supplied scoring data, not independently verified human inter-rater reliability. Do not use them as evidence of validated human agreement or regulatory compliance. See [provenance and data availability](phase2/docs/PROVENANCE.md).
 
-A hierarchical taxonomy contains 12 parent failure modes and 18 submodes in four execution layers. Five governance stacks (EU, US, China, ISO/IEC and frontier-lab voluntary frameworks) yield 90 source-stack/submode combinations and 180 D3/D4 dimension records. D3 means *technical specificity* and D4 *testability*, each defined ordinally from 0 to 3. The comparison is the equally weighted **outer layers (L1/L4) minus middle layers (L2/L3)**.
+## Research question and scope
 
-**Do not interpret the matrix's missing values as verified regulatory absence.** Conditional evidence is assessed under a reference robot scenario. Existing numerical provision-level candidates are lower-bound information only; no unconditional exact scores were established. Bounds are identification intervals, **not confidence intervals**. Across all 192 frozen post-validation comparisons, zero is contained in the interval; the original direction-of-gap hypothesis is unresolved.
+VLA models connect natural-language instructions and visual observations to physical action. We examine whether selected public governance instruments provide failure-specific technical content and verification criteria across that connection. The revised framework has **12 parent failure modes, 18 submodes, four execution layers and four governance stacks** (EU, US, China, and frontier-laboratory policies; eight coded entries). The fixed reference use case is a public-facing mobile manipulation service robot operating near people, with a frontier-model scope assumption. Licensed ISO/IEC clauses are not quantitatively coded. The corpus is purposive, not a complete regulatory inventory.
 
-## Reproduce the reported bounds
+| Layer | Scope | Comparison group |
+|---|---|---|
+| L1 | Foundation model | Outer |
+| L2 | Instruction interpretation and safety reasoning | Middle |
+| L3 | Action planning and control | Middle |
+| L4 | Physical system and human interaction | Outer |
+
+Each of 72 stack–submode pairs has two ordinal dimensions: D3 technical specificity and D4 testability (0–3; U denotes unresolved applicability/interpretation). Parent modes and stacks receive equal weight, splitting parent weights among submodes. U is bounded, not imputed. Identification bounds are not statistical confidence intervals.
+
+## Reproduced numerical patterns (conditional on supplied ratings)
+
+| Computational check | Result |
+|---|---:|
+| Recorded dimension-level scores | 144 (141 numeric, 3 U) |
+| Post-calibration pairs in records | 62 |
+| Post-calibration recorded D3 / D4 weighted agreement κ | 0.827 / 0.928 |
+| D3 outer − middle (final matrix) | [+0.257, +0.424] |
+| D3 strict pre-review uncertainty | [−0.021, +0.875] |
+| D3 numeric coder-range uncertainty | [+0.215, +0.625] |
+| D3 equal submode weights | [+0.292, +0.468] |
+| D3 EU and US subset | [+0.250, +0.333] |
+| D3 temporal scenario (three EU rows, four dimension cells across D3/D4) | [+0.236, +0.403] |
+| D3 alternative EU machinery scenario | [+0.174, +0.340] |
+| D4 outer − middle (final matrix) | [−0.069, +0.056] |
+| D4 capped by failure specificity | [+0.104, +0.229] |
+| Resolved D4 records at score 3 | 0 of 71 |
+
+The D3 outer-layer advantage is present in the final scoring matrix and the tested pooled scenarios, but not established under strict pre-review bounds. The lowest-scoring execution layer differs across stacks; the D4 direction is scoring-rule dependent, not proof of parity. The absence of a score of 3 is limited to the resolved selected records, not a claim about uncoded instruments, technical standards or actual robot practice.
+
+## Reproduce the four-stack computational audit
+
+Python 3.11 is recommended. From the repository root:
+
+```bash
+python -m pip install -r phase2/requirements.txt
+python phase2/scripts/reproduce.py
+```
+
+The replay validates all 120 original numeric bounds, six agreement summary rows (including percentile intervals), and the additional sensitivity sweep. Exact fractional arithmetic fixes four strict pre-review sign flags whose true lower bound is zero; the original notebook CSV remains archived unchanged. It regenerates PDF/PNG figures and outputs under `phase2/generated/`. The agreement replay preserves both pass ratings within each resample; the archived 5,000-resample bootstrap (seed 42) resamples eligible dimension-level pairs, including for the pooled interval, **not complete stack–submode rows**. It does not reproduce source collection, legal interpretation, private workbook metadata, independent human coding, or physical robot experiments.
+
+For Google Colab, open [the reproducibility notebook](phase2/VLA_Governance_Phase2_Colab.ipynb) in a fresh runtime. It clones this repository and runs the same public replay.
+
+## Repository map
+
+- [phase2/data/](phase2/data/) — publicly released scoring-record extract, clause locators and recorded disagreement evidence; not original human workbooks.
+- [phase2/results/](phase2/results/) — exact-arithmetic bounds, recorded agreement replay, additional sensitivity table and audit log.
+- [phase2/archive/](phase2/archive/) — original Phase 2 notebook CSV results retained for comparison.
+- [phase2/scripts/](phase2/scripts/) — deterministic replay, agreement, sensitivity and figure generation.
+- [phase2/figures/](phase2/figures/) — revised vector figures and methodology diagram.
+- [phase2/docs/](phase2/docs/) — protocol description, coding guide, data limitations.
+- [phase2/manuscript/](phase2/manuscript/) — revised working-draft sections, abstract, conclusion and reference additions. These are not a complete submission-ready LaTeX project.
+- [Original five-stack study](docs/DATA_AVAILABILITY.md) — root-level data, results, scripts, and documents from the earlier study are retained unchanged for version provenance.
+
+### Figures
+
+- [Methodology workflow](phase2/figures/VLA_Governance_Methodology.pdf)
+- [Figure 1 — recorded governance matrix](phase2/figures/Figure1_VLA_Governance_Matrix.pdf)
+- [Figure 2 — contrast and stack-level profiles](phase2/figures/Figure2_VLA_Governance_Contrasts.pdf)
+
+The seven verification tests and the eldercare protective-separation calculation in the discussion are **unvalidated candidate procedures and illustrative calculations**, not operational safety instructions, certification criteria or evidence of hardware experiments.
+
+## Legacy five-stack analysis
+
+The original baseline at the root uses five stacks, 90 stack–submode pairs, 180 dimension records and 192 identification bounds. All 192 older frozen contrasts include zero; it is a different corpus/scoring version, not a contradiction to be silently overwritten.
 
 ```bash
 python -m pip install -r requirements.txt
 python scripts/reproduce.py
 ```
 
-This checks all 192 frozen intervals against the committed results, with numerical tolerance `1e-9`. It does **not** reproduce source collection, web retrieval, or paid AI adjudication. Those stages involved versioned source documents, manual assessment, and human source validation.
-
-## Public materials
-
-- `data/governance_matrix.csv`: 180 governance dimension records, with conditional assessment and missingness fields.
-- `data/empirical_associations.csv`: 29 source/submode associations, with 21 direct and 8 adjacent classifications; direct does **not** necessarily mean physical hardware validation.
-- `results/identification_bounds.csv`: all 192 resulting sensitivity bounds.
-- `scripts/reproduce.py`: deterministic replay and assertions.
-- `docs/enhancement_dispositions.csv`: 50 enhancements, including 32 explicitly documented limitations.
-- `docs/DATA_AVAILABILITY.md`: public versus restricted audit materials, methodological provenance and redistribution limitations.
-
-## Critical limitations
-
-The corpus is bounded rather than an exhaustive jurisdiction-wide survey. Applicability and instrument force vary; catalog abstracts and draft roadmaps do not establish binding obligations. The researcher personally verified 22 previously disputed AI-assisted judgments; this was **not** independent blinded human inter-rater validation. Other agreements remain provisional. The public package omits personal reviewer records, raw model outputs, scraped third-party documents and passages that have not been approved for republication.
-
-This code/data package is **not yet a formally archived immutable release or independently audited reproduction**. For manuscript citation, cite a tagged version or an archival DOI after the release is finalized.
+See the [original data availability statement](docs/DATA_AVAILABILITY.md). Cite repository versions or commit identifiers when using any materials; check the exact legal version and source applicability independently. No new redistribution license is asserted by this update. Privately held workbooks, personal coder metadata, licensed normative clauses and confidential source packets are not published here.
