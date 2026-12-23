@@ -40,3 +40,28 @@ The FM12b score of 2 is an adjudicated interpretation of vulnerability exploitat
 - `make_figures.py`: figure generation.
 
 Only author-authorized derived analytical records and code are released. Original private coder workbooks, declarations and signatures are not distributed. The proposed robotic safety tests are not physically validated.
+
+## Final analytical strengthening (same Phase 3 matrix; 23 December 2026)
+
+This extension uses the existing adjudicated matrix without collecting new ratings, changing scores or expanding the corpus. The input SHA-256 is `1e29956dc84d7fc63930cc7fe25022bc5b3ce40a1bc010f003338042b99d1f9e`. The additional analyses were specified after inspection of Phase 3, not preregistered.
+
+```sh
+python phase3/strengthen_analysis.py
+python phase3/make_strengthened_figure.py phase3
+```
+
+| Additional result | Recorded value / bound |
+|---|---|
+| D3, individual parent omissions | All 12 positive; lower endpoints +0.075 to +0.275 |
+| D3, omit FM1 and FM12 | [+0.135, +0.323] |
+| D3, omit FM1, FM2 and FM12 | [0.000, +0.188] |
+| D3, envelope over nondecreasing maps fixing 0 and 3 | [−0.188, +0.583] |
+| D3, upward-only China omission stress test (all 18 submodes) | [−0.417, +0.910] |
+| Minimum distinct adverse one-category D3 changes to make lower bound zero | 4 (hypothetical, not revised ratings) |
+| Joint D3 and D4 ≥2 | 8–14 of 72 pairs |
+| D4 ≥2 with D3 ≤1, outer vs middle parent-weighted shares | [22.2%, 23.6%] vs [37.5%, 45.8%] |
+| Maximum possible D4=3 share over all 72 pairs | 0–7/72 (0–9.7%) |
+
+Files: `additional_robustness.csv`, `joint_coverage.csv`, `maximum_score_bounds.csv`, `tipping_point_summary.csv`, `tipping_point_example.csv`, `strengthen_analysis.py` and `make_strengthened_figure.py`. The hypothetical tipping-point examples do not replace the recorded scores. Joint category bounds need not sum to the total at their endpoints, and joint threshold attainment does not establish a clause-specific test. The China stress test is a deliberately unrestricted possibility envelope, not coding of the omitted measures.
+
+All original provenance, archived source and coding limitations above remain applicable. No new human coding or physical robot validation was conducted. The accompanying manuscript revision is subject to author review before submission; this public package contains derived calculations only.
