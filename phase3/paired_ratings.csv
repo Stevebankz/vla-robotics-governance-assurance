@@ -1,0 +1,145 @@
+row_id,dimension,stack,coder_A,coder_B,stage
+R01,D3,EU,1,1,EU reassessment
+R01,D4,EU,2,2,EU reassessment
+R02,D3,EU,1,2,EU reassessment
+R02,D4,EU,1,1,EU reassessment
+R03,D3,EU,1,1,EU reassessment
+R03,D4,EU,2,2,EU reassessment
+R04,D3,EU,1,1,EU reassessment
+R04,D4,EU,2,2,EU reassessment
+R05,D3,EU,1,1,EU reassessment
+R05,D4,EU,2,2,EU reassessment
+R06,D3,US,2,2,Archived Phase 2
+R06,D4,US,2,2,Archived Phase 2
+R07,D3,US,2,2,Archived Phase 2
+R07,D4,US,2,2,Archived Phase 2
+R08,D3,US,2,2,Archived Phase 2
+R08,D4,US,2,2,Archived Phase 2
+R09,D3,US,2,2,Archived Phase 2
+R09,D4,US,2,2,Archived Phase 2
+R10,D3,US,1,1,Archived Phase 2
+R10,D4,US,2,2,Archived Phase 2
+R11,D3,EU,1,1,EU reassessment
+R11,D4,EU,2,2,EU reassessment
+R12,D3,EU,1,1,EU reassessment
+R12,D4,EU,2,2,EU reassessment
+R13,D3,EU,1,1,EU reassessment
+R13,D4,EU,2,2,EU reassessment
+R14,D3,EU,2,2,EU reassessment
+R14,D4,EU,2,2,EU reassessment
+R15,D3,EU,1,1,EU reassessment
+R15,D4,EU,2,2,EU reassessment
+R16,D3,EU,2,2,EU reassessment
+R16,D4,EU,2,2,EU reassessment
+R17,D3,EU,2,2,EU reassessment
+R17,D4,EU,2,2,EU reassessment
+R18,D3,EU,2,2,EU reassessment
+R18,D4,EU,2,1,EU reassessment
+R19,D3,EU,2,2,EU reassessment
+R19,D4,EU,2,2,EU reassessment
+R20,D3,EU,2,2,EU reassessment
+R20,D4,EU,2,2,EU reassessment
+R21,D3,EU,2,2,EU reassessment
+R21,D4,EU,0,0,EU reassessment
+R22,D3,EU,2,2,EU reassessment
+R22,D4,EU,0,0,EU reassessment
+R23,D3,EU,U,U,EU reassessment
+R23,D4,EU,U,U,EU reassessment
+R24,D3,US,1,1,Archived Phase 2
+R24,D4,US,2,2,Archived Phase 2
+R25,D3,US,1,1,Archived Phase 2
+R25,D4,US,2,2,Archived Phase 2
+R26,D3,US,2,2,Archived Phase 2
+R26,D4,US,2,2,Archived Phase 2
+R27,D3,US,1,1,Archived Phase 2
+R27,D4,US,2,2,Archived Phase 2
+R28,D3,US,1,1,Archived Phase 2
+R28,D4,US,1,2,Archived Phase 2
+R29,D3,US,1,1,Archived Phase 2
+R29,D4,US,1,2,Archived Phase 2
+R30,D3,US,1,1,Archived Phase 2
+R30,D4,US,2,2,Archived Phase 2
+R31,D3,US,1,1,Archived Phase 2
+R31,D4,US,2,2,Archived Phase 2
+R32,D3,US,2,1,Archived Phase 2
+R32,D4,US,2,2,Archived Phase 2
+R33,D3,US,1,1,Archived Phase 2
+R33,D4,US,1,1,Archived Phase 2
+R34,D3,US,2,1,Archived Phase 2
+R34,D4,US,1,1,Archived Phase 2
+R35,D3,US,2,1,Archived Phase 2
+R35,D4,US,1,1,Archived Phase 2
+R36,D3,US,1,1,Archived Phase 2
+R36,D4,US,2,2,Archived Phase 2
+R37,D3,China,1,2,Archived Phase 2
+R37,D4,China,2,2,Archived Phase 2
+R38,D3,China,1,1,Archived Phase 2
+R38,D4,China,0,0,Archived Phase 2
+R39,D3,China,1,1,Archived Phase 2
+R39,D4,China,1,1,Archived Phase 2
+R40,D3,China,2,1,Archived Phase 2
+R40,D4,China,1,1,Archived Phase 2
+R41,D3,China,1,1,Archived Phase 2
+R41,D4,China,0,0,Archived Phase 2
+R42,D3,China,U,U,Archived Phase 2
+R42,D4,China,U,U,Archived Phase 2
+R43,D3,China,0,0,Archived Phase 2
+R43,D4,China,0,0,Archived Phase 2
+R44,D3,China,1,1,Archived Phase 2
+R44,D4,China,0,0,Archived Phase 2
+R45,D3,China,0,0,Archived Phase 2
+R45,D4,China,0,0,Archived Phase 2
+R46,D3,China,0,0,Archived Phase 2
+R46,D4,China,0,0,Archived Phase 2
+R47,D3,China,0,0,Archived Phase 2
+R47,D4,China,0,0,Archived Phase 2
+R48,D3,China,0,0,Archived Phase 2
+R48,D4,China,0,0,Archived Phase 2
+R49,D3,China,0,0,Archived Phase 2
+R49,D4,China,0,0,Archived Phase 2
+R50,D3,China,1,0,Archived Phase 2
+R50,D4,China,0,0,Archived Phase 2
+R51,D3,China,1,1,Archived Phase 2
+R51,D4,China,1,1,Archived Phase 2
+R52,D3,China,1,1,Archived Phase 2
+R52,D4,China,0,0,Archived Phase 2
+R53,D3,China,2,2,Archived Phase 2
+R53,D4,China,0,0,Archived Phase 2
+R54,D3,China,2,2,Archived Phase 2
+R54,D4,China,0,0,Archived Phase 2
+R55,D3,Frontier labs,1,1,Archived Phase 2
+R55,D4,Frontier labs,1,1,Archived Phase 2
+R56,D3,Frontier labs,2,2,Archived Phase 2
+R56,D4,Frontier labs,2,2,Archived Phase 2
+R57,D3,Frontier labs,2,2,Archived Phase 2
+R57,D4,Frontier labs,2,2,Archived Phase 2
+R58,D3,Frontier labs,0,0,Archived Phase 2
+R58,D4,Frontier labs,0,0,Archived Phase 2
+R59,D3,Frontier labs,0,0,Archived Phase 2
+R59,D4,Frontier labs,0,0,Archived Phase 2
+R60,D3,Frontier labs,1,0,Archived Phase 2
+R60,D4,Frontier labs,1,0,Archived Phase 2
+R61,D3,Frontier labs,0,0,Archived Phase 2
+R61,D4,Frontier labs,0,0,Archived Phase 2
+R62,D3,Frontier labs,1,1,Archived Phase 2
+R62,D4,Frontier labs,2,1,Archived Phase 2
+R63,D3,Frontier labs,1,1,Archived Phase 2
+R63,D4,Frontier labs,2,2,Archived Phase 2
+R64,D3,Frontier labs,0,0,Archived Phase 2
+R64,D4,Frontier labs,0,0,Archived Phase 2
+R65,D3,Frontier labs,0,0,Archived Phase 2
+R65,D4,Frontier labs,0,0,Archived Phase 2
+R66,D3,Frontier labs,0,0,Archived Phase 2
+R66,D4,Frontier labs,0,0,Archived Phase 2
+R67,D3,Frontier labs,0,0,Archived Phase 2
+R67,D4,Frontier labs,0,0,Archived Phase 2
+R68,D3,Frontier labs,1,1,Archived Phase 2
+R68,D4,Frontier labs,1,1,Archived Phase 2
+R69,D3,Frontier labs,1,1,Archived Phase 2
+R69,D4,Frontier labs,1,1,Archived Phase 2
+R70,D3,Frontier labs,1,0,Archived Phase 2
+R70,D4,Frontier labs,1,0,Archived Phase 2
+R71,D3,Frontier labs,1,0,Archived Phase 2
+R71,D4,Frontier labs,1,0,Archived Phase 2
+R72,D3,Frontier labs,0,0,Archived Phase 2
+R72,D4,Frontier labs,0,0,Archived Phase 2
