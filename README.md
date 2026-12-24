@@ -1,6 +1,6 @@
 # From Language to Motion: Governance Gaps in Vision–Language–Action Robot Safety
 
-## Latest release — Phase 3 strengthened analysis (23 December 2026)
+## Latest release — Phase 3 strengthened analysis
 
 The author-authorized [Phase 3 replication package](phase3/README.md) is now available, including the revised four-stack matrix, recorded rating pairs, clause/version locators, hash comparison, exact-arithmetic analyses, row-bootstrap agreement estimates, and figure-generation code. **Use Phase 3 for the revised manuscript.** Phase 2 and its data remain archived below for historical comparison.
 
